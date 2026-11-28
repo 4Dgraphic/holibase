@@ -187,6 +187,13 @@
             "CH-GR"
           ],
           "learned": "2026-10-21"
+        },
+        {
+          "url": "https://www.nw.ch/_docn/456520/Ferien._Schulen_NW_26-27_bis_31-32.pdf",
+          "scopes": [
+            "CH-NW"
+          ],
+          "learned": "2026-11-28"
         }
       ]
     },
@@ -327,6 +334,27 @@
             "ES-NC"
           ],
           "learned": "2026-10-28"
+        },
+        {
+          "url": "https://www.caib.es/sites/planificacioicentres/f/549994",
+          "scopes": [
+            "ES-IB"
+          ],
+          "learned": "2026-11-28"
+        },
+        {
+          "url": "https://www.caib.es/eboibfront/pdf/es/2026/41/1216209",
+          "scopes": [
+            "ES-IB"
+          ],
+          "learned": "2026-11-28"
+        },
+        {
+          "url": "https://web.larioja.org/bor-portada/boranuncio?n=anu-576591",
+          "scopes": [
+            "ES-RI"
+          ],
+          "learned": "2026-11-28"
         }
       ]
     },
@@ -434,6 +462,13 @@
             "Sheffield City Council"
           ],
           "learned": "2026-10-18"
+        },
+        {
+          "url": "https://www.devon.gov.uk/support-schools-settings/administration-and-finance/administration/term-dates/",
+          "scopes": [
+            "Devon County Council"
+          ],
+          "learned": "2026-11-28"
         }
       ]
     },
@@ -679,6 +714,22 @@
         "(^|\\.)izm\\.gov\\.lv$",
         "(^|\\.)gov\\.lv$",
         "(^|\\.)likumi\\.lv$"
+      ],
+      "sources": [
+        {
+          "url": "https://likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku",
+          "scopes": [
+            "LV"
+          ],
+          "learned": "2026-11-28"
+        },
+        {
+          "url": "https://www.izm.gov.lv/lv/jaunums/apstiprinati-20262027-macibu-gada-sakuma-beigu-un-brivdienu-laiki",
+          "scopes": [
+            "LV"
+          ],
+          "learned": "2026-11-28"
+        }
       ]
     },
     "MC": {
@@ -686,6 +737,15 @@
       "lang": "fr",
       "official": [
         "(^|\\.)gouv\\.mc$"
+      ],
+      "sources": [
+        {
+          "url": "https://journaldemonaco.gouv.mc/en/Journaux/2026/Journal-8825/Arrete-Ministeriel-n-2026-610-du-5-novembre-2026-portant-fixation-du-calendrier-des-vacances-scolaires-pour-l-annee-2027-2028",
+          "scopes": [
+            "MC"
+          ],
+          "learned": "2026-11-28"
+        }
       ]
     },
     "MT": {
@@ -817,6 +877,22 @@
       "lang": "sl",
       "official": [
         "(^|\\.)gov\\.si$"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.si/assets/ministrstva/MVI/Dokumenti/Osnovna-sola/Solski-koledar/2026_2027/Podrobnejsa-navodila-o-solskem-koledarju-za-OS-za-sol-leto-2026-2027.pdf",
+          "scopes": [
+            "SI"
+          ],
+          "learned": "2026-11-28"
+        },
+        {
+          "url": "https://www.gov.si/assets/ministrstva/MVI/Dokumenti/Srednja-sola/Solski-koledar/Solski-koledar-2026-2027/Pocitnice-in-pouka-prosti-dnevi-izpitni-roki-okvirni-koledar-splosne-in-poklicne-mature-ter-zakljucnega-izpita-za-2026-2027.pdf",
+          "scopes": [
+            "SI"
+          ],
+          "learned": "2026-11-28"
+        }
       ]
     },
     "SK": {
