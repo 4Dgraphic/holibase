@@ -87,11 +87,14 @@ def main() -> int:
         rows, gaps = [], defaultdict(list)
         for cc in PRIORITY + sorted(set(scopes) - set(PRIORITY)):
             items = scopes.get(cc, [])
-            cy = cc in CALENDAR_YEAR or any(len(y) == 4 for s in items for y in s["years"])
-            c_lbl, n_lbl = (cur_cy, next_cy) if cy else (cur_sy, next_sy)
+            # Decide per region, not per country: one calendar-year region (e.g. New Caledonia in France)
+            # must not make the whole country look outdated.
+            for s in items:
+                cy = cc in CALENDAR_YEAR or any(len(y) == 4 for y in s["years"])
+                s["cur"], s["next"] = (cur_cy, next_cy) if cy else (cur_sy, next_sy)
             n = len(items)
-            has_cur = sum(c_lbl in s["years"] for s in items)
-            has_next = sum(n_lbl in s["years"] for s in items)
+            has_cur = sum(s["cur"] in s["years"] for s in items)
+            has_next = sum(s["next"] in s["years"] for s in items)
             if not n:
                 status = "⚪ no data"
             elif has_cur >= 0.9 * n and has_next >= 0.9 * n:
@@ -108,7 +111,7 @@ def main() -> int:
                             f"{', '.join(sorted({src for s in items for src in s['sources']})) or '–'} |")
             if n and has_cur:  # only countries that are alive: list what is missing for next year
                 for s in items:
-                    if n_lbl not in s["years"]:
+                    if s["next"] not in s["years"]:
                         gaps[cc].append(s["label"])
 
         n_ready = sum("🟢" in r for r in rows)
