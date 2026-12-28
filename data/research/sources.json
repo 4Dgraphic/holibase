@@ -8,6 +8,15 @@
         "(^|\\.)govern\\.ad$",
         "(^|\\.)educacio\\.ad$",
         "(^|\\.)bopa\\.ad$"
+      ],
+      "sources": [
+        {
+          "url": "https://www.govern.ad/documents/1898932/3505774/Calendari_escolar_2027-2028.pdf/8029847e-45b8-3594-7e3a-e08804b48573",
+          "scopes": [
+            "AD"
+          ],
+          "learned": "2026-12-28"
+        }
       ]
     },
     "AT": {
@@ -194,6 +203,21 @@
             "CH-NW"
           ],
           "learned": "2026-11-28"
+        },
+        {
+          "url": "https://www.ow.ch/_docn/447910/Schulferienplan_prov__2028-2034.pdf",
+          "scopes": [
+            "Volksschule (ohne Engelberg), Kantonsschule, Berufs- und Weiterbildungszentrum",
+            "Volksschule Engelberg, Gymnasium Stiftsschule Engelberg"
+          ],
+          "learned": "2026-12-28"
+        },
+        {
+          "url": "https://ar.ch/fileadmin/user_upload/Departement_Bildung_Kultur/Amt_fuer_Volksschule/eHandbuch_Volksschule/2026-06-23_FerienrichtdatenVolksschulenAppenzellAusserrhoden_v1.3.pdf",
+          "scopes": [
+            "CH-AR"
+          ],
+          "learned": "2026-12-28"
         }
       ]
     },
@@ -469,6 +493,13 @@
             "Devon County Council"
           ],
           "learned": "2026-11-28"
+        },
+        {
+          "url": "https://www.surreycc.gov.uk/schools-and-learning/schools/term-dates",
+          "scopes": [
+            "Surrey County Council"
+          ],
+          "learned": "2026-12-28"
         }
       ]
     },
@@ -665,6 +696,20 @@
             "IT-65"
           ],
           "learned": "2026-10-28"
+        },
+        {
+          "url": "https://www.regione.piemonte.it/web/temi/istruzione-formazione-lavoro/istruzione/calendario-rete-scolastica/calendario-scolastico",
+          "scopes": [
+            "IT-21"
+          ],
+          "learned": "2026-12-28"
+        },
+        {
+          "url": "https://www.ufficiostampa.provincia.tn.it/Comunicati/Il-calendario-scolastico-2026-20272",
+          "scopes": [
+            "IT-TN"
+          ],
+          "learned": "2026-12-28"
         }
       ]
     },
@@ -870,6 +915,22 @@
         "(^|\\.)mpn\\.gov\\.rs$",
         "(^|\\.)gov\\.rs$",
         "(^|\\.)prosveta\\.gov\\.rs$"
+      ],
+      "sources": [
+        {
+          "url": "https://prosveta.gov.rs/wp-content/uploads/2026/06/Kalendar-OS-2026-2027.-godina.pdf",
+          "scopes": [
+            "RS"
+          ],
+          "learned": "2026-12-28"
+        },
+        {
+          "url": "https://prosveta.gov.rs/wp-content/uploads/2026/06/KALENDAR-SREDNJE-PRAVILNIK-2026-2027.pdf",
+          "scopes": [
+            "RS"
+          ],
+          "learned": "2026-12-28"
+        }
       ]
     },
     "SI": {

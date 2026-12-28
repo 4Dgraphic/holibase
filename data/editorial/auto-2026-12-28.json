@@ -1,0 +1,3115 @@
+{
+ "dataset": "auto-research-2026-12-28",
+ "retrieved": "2026-12-28",
+ "method": "Automatic research: official documents read by OpenAI gpt-6-luna, dates checked against the document text and other sources (scripts/auto_research.py).",
+ "calendars": [
+  {
+   "id": "4f14bd17-3e21-5066-b45c-45bc59c3c5d9",
+   "country_code": "CH",
+   "subdivision_code": "CH-FR",
+   "authority": "Calendrier majoritaire (toutes les communes sauf Morat/Murten et Kerzers)",
+   "authority_id": "046a91c2-fe87-5098-9f5f-338ad0217b71",
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2029-30",
+   "status": "pending",
+   "source_url": "https://www.fr.ch/dfac/vacances-scolaires",
+   "first_day": "2029-08-23",
+   "last_day": "2030-07-05",
+   "notes": "Automatically extracted from fr.ch (OpenAI gpt-6-luna); 15 of 16 dates found in the document; 1 of 16 dates not found in the document.",
+   "periods": [
+    {
+     "start_date": "2029-10-15",
+     "end_date": "2029-10-26",
+     "kind": "break",
+     "label": "Vacances d’automne",
+     "names": {
+      "en": "Autumn break",
+      "fr": "Vacances d’automne"
+     }
+    },
+    {
+     "start_date": "2029-11-01",
+     "end_date": "2029-11-01",
+     "kind": "holiday",
+     "label": "Toussaint",
+     "names": {
+      "en": "All Saints’ Day",
+      "fr": "Toussaint"
+     }
+    },
+    {
+     "start_date": "2029-12-08",
+     "end_date": "2029-12-08",
+     "kind": "holiday",
+     "label": "Immaculée Conception",
+     "names": {
+      "en": "Immaculate Conception",
+      "fr": "Immaculée Conception"
+     }
+    },
+    {
+     "start_date": "2029-12-24",
+     "end_date": "2030-01-04",
+     "kind": "break",
+     "label": "Vacances Noël",
+     "names": {
+      "en": "Christmas break",
+      "fr": "Vacances Noël"
+     }
+    },
+    {
+     "start_date": "2030-02-04",
+     "end_date": "2030-02-08",
+     "kind": "break",
+     "label": "Vacances carnaval",
+     "names": {
+      "en": "Carnival break",
+      "fr": "Vacances carnaval"
+     }
+    },
+    {
+     "start_date": "2030-04-19",
+     "end_date": "2030-05-03",
+     "kind": "break",
+     "label": "Vacances de Pâques",
+     "names": {
+      "en": "Easter break",
+      "fr": "Vacances de Pâques"
+     }
+    },
+    {
+     "start_date": "2030-05-30",
+     "end_date": "2030-05-30",
+     "kind": "holiday",
+     "label": "Ascension",
+     "names": {
+      "en": "Ascension",
+      "fr": "Ascension"
+     }
+    },
+    {
+     "start_date": "2030-05-31",
+     "end_date": "2030-05-31",
+     "kind": "holiday",
+     "label": "Pont de l’Ascension",
+     "names": {
+      "en": "Ascension bridge day",
+      "fr": "Pont de l’Ascension"
+     }
+    },
+    {
+     "start_date": "2030-06-10",
+     "end_date": "2030-06-10",
+     "kind": "holiday",
+     "label": "Lundi de Pentecôte",
+     "names": {
+      "en": "Whit Monday",
+      "fr": "Lundi de Pentecôte"
+     }
+    },
+    {
+     "start_date": "2030-06-20",
+     "end_date": "2030-06-20",
+     "kind": "holiday",
+     "label": "Fête-Dieu",
+     "names": {
+      "en": "Corpus Christi",
+      "fr": "Fête-Dieu"
+     }
+    }
+   ]
+  },
+  {
+   "id": "0fa6b15c-ec86-5bf2-a638-db8ceffb817f",
+   "country_code": "CH",
+   "subdivision_code": "CH-ZH",
+   "authority": "Kantonsschulen Stadt Zürich",
+   "authority_id": "62b3dbd7-0795-5c89-84e8-e3a1f8cb9e6a",
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2026-27",
+   "status": "pending",
+   "source_url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/bildung/bildungssystem/schulferien/mittel--und-berufsfachschulen/mittelschulen/Ferien_Mittelschulen_SJ_2026_2027.pdf",
+   "first_day": "2026-08-17",
+   "last_day": null,
+   "notes": "Automatically extracted from zh.ch (OpenAI gpt-6-luna); 16 of 16 dates found in the document; differs from editorial.",
+   "periods": [
+    {
+     "start_date": "2026-10-05",
+     "end_date": "2026-10-17",
+     "kind": "break",
+     "label": "Herbstferien",
+     "names": {
+      "en": "Autumn break",
+      "de": "Herbstferien"
+     }
+    },
+    {
+     "start_date": "2026-12-21",
+     "end_date": "2027-01-02",
+     "kind": "break",
+     "label": "Weihnachtsferien",
+     "names": {
+      "en": "Christmas break",
+      "de": "Weihnachtsferien"
+     }
+    },
+    {
+     "start_date": "2027-02-15",
+     "end_date": "2027-02-27",
+     "kind": "break",
+     "label": "Sportferien",
+     "names": {
+      "en": "Winter break",
+      "de": "Sportferien"
+     }
+    },
+    {
+     "start_date": "2027-03-26",
+     "end_date": "2027-03-29",
+     "kind": "break",
+     "label": "Ostern",
+     "names": {
+      "en": "Easter break",
+      "de": "Ostern"
+     }
+    },
+    {
+     "start_date": "2027-04-19",
+     "end_date": "2027-04-19",
+     "kind": "holiday",
+     "label": "Sechseläuten (Stadt Zürich)",
+     "names": {
+      "en": "Sechseläuten",
+      "de": "Sechseläuten (Stadt Zürich)"
+     }
+    },
+    {
+     "start_date": "2027-04-26",
+     "end_date": "2027-05-08",
+     "kind": "break",
+     "label": "Frühlingsferien",
+     "names": {
+      "en": "Spring break",
+      "de": "Frühlingsferien"
+     }
+    },
+    {
+     "start_date": "2027-05-15",
+     "end_date": "2027-05-17",
+     "kind": "holiday",
+     "label": "Pfingsten",
+     "names": {
+      "en": "Pentecost",
+      "de": "Pfingsten"
+     }
+    },
+    {
+     "start_date": "2027-07-19",
+     "end_date": "2027-08-21",
+     "kind": "break",
+     "label": "Sommerferien",
+     "names": {
+      "en": "Summer break",
+      "de": "Sommerferien"
+     }
+    }
+   ]
+  },
+  {
+   "id": "129075da-b47a-5bdf-aec9-f4d358d002b4",
+   "country_code": "CH",
+   "subdivision_code": "CH-ZH",
+   "authority": "Kantonsschulen Stadt Zürich",
+   "authority_id": "62b3dbd7-0795-5c89-84e8-e3a1f8cb9e6a",
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2027-28",
+   "status": "pending",
+   "source_url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/bildung/bildungssystem/schulferien/mittel--und-berufsfachschulen/mittelschulen/Ferien_Mittelschulen_SJ_2027_2028.pdf",
+   "first_day": "2027-08-23",
+   "last_day": null,
+   "notes": "Automatically extracted from zh.ch (OpenAI gpt-6-luna); 16 of 16 dates found in the document; differs from editorial.",
+   "periods": [
+    {
+     "start_date": "2027-10-11",
+     "end_date": "2027-10-23",
+     "kind": "break",
+     "label": "Herbstferien",
+     "names": {
+      "en": "Autumn break",
+      "de": "Herbstferien"
+     }
+    },
+    {
+     "start_date": "2027-12-20",
+     "end_date": "2028-01-01",
+     "kind": "break",
+     "label": "Weihnachtsferien",
+     "names": {
+      "en": "Christmas break",
+      "de": "Weihnachtsferien"
+     }
+    },
+    {
+     "start_date": "2028-02-14",
+     "end_date": "2028-02-26",
+     "kind": "break",
+     "label": "Sportferien",
+     "names": {
+      "en": "Winter break",
+      "de": "Sportferien"
+     }
+    },
+    {
+     "start_date": "2028-04-14",
+     "end_date": "2028-04-29",
+     "kind": "break",
+     "label": "Ostern",
+     "names": {
+      "en": "Easter break",
+      "de": "Ostern"
+     }
+    },
+    {
+     "start_date": "2028-04-24",
+     "end_date": "2028-04-24",
+     "kind": "holiday",
+     "label": "Sechseläuten (Stadt Zürich)",
+     "names": {
+      "en": "Sechseläuten",
+      "de": "Sechseläuten (Stadt Zürich)"
+     }
+    },
+    {
+     "start_date": "2028-05-25",
+     "end_date": "2028-05-27",
+     "kind": "break",
+     "label": "Auffahrtsbrücke",
+     "names": {
+      "en": "Ascension bridge days",
+      "de": "Auffahrtsbrücke"
+     }
+    },
+    {
+     "start_date": "2028-06-03",
+     "end_date": "2028-06-05",
+     "kind": "holiday",
+     "label": "Pfingsten",
+     "names": {
+      "en": "Pentecost",
+      "de": "Pfingsten"
+     }
+    },
+    {
+     "start_date": "2028-07-17",
+     "end_date": "2028-08-19",
+     "kind": "break",
+     "label": "Sommerferien",
+     "names": {
+      "en": "Summer break",
+      "de": "Sommerferien"
+     }
+    }
+   ]
+  },
+  {
+   "id": "58981914-392b-56bb-9610-a5e4fdcc8866",
+   "country_code": "CH",
+   "subdivision_code": "CH-NW",
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2029-30",
+   "status": "confirmed",
+   "source_url": "https://www.nw.ch/_docn/456520/Ferien._Schulen_NW_26-27_bis_31-32.pdf",
+   "first_day": "2029-08-20",
+   "last_day": null,
+   "notes": "Automatically extracted from nw.ch (OpenAI gpt-6-luna); 17 of 17 dates found in the document; all dates found in the official document.",
+   "periods": [
+    {
+     "start_date": "2029-09-29",
+     "end_date": "2029-10-14",
+     "kind": "break",
+     "label": "Herbst",
+     "names": {
+      "en": "Autumn break",
+      "de": "Herbst"
+     }
+    },
+    {
+     "start_date": "2029-11-01",
+     "end_date": "2029-11-01",
+     "kind": "holiday",
+     "label": "Allerheiligen",
+     "names": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen"
+     }
+    },
+    {
+     "start_date": "2029-12-08",
+     "end_date": "2029-12-08",
+     "kind": "holiday",
+     "label": "Mariä Empfängnis",
+     "names": {
+      "en": "Immaculate Conception",
+      "de": "Mariä Empfängnis"
+     }
+    },
+    {
+     "start_date": "2029-12-22",
+     "end_date": "2030-01-06",
+     "kind": "break",
+     "label": "Weihnachten",
+     "names": {
+      "en": "Christmas break",
+      "de": "Weihnachten"
+     }
+    },
+    {
+     "start_date": "2030-02-23",
+     "end_date": "2030-03-10",
+     "kind": "break",
+     "label": "Fasnacht",
+     "names": {
+      "en": "Carnival break",
+      "de": "Fasnacht"
+     }
+    },
+    {
+     "start_date": "2030-03-19",
+     "end_date": "2030-03-19",
+     "kind": "holiday",
+     "label": "Josefstag",
+     "names": {
+      "en": "St Joseph's Day",
+      "de": "Josefstag"
+     }
+    },
+    {
+     "start_date": "2030-04-19",
+     "end_date": "2030-05-05",
+     "kind": "break",
+     "label": "Ostern",
+     "names": {
+      "en": "Easter break",
+      "de": "Ostern"
+     }
+    },
+    {
+     "start_date": "2030-05-30",
+     "end_date": "2030-05-30",
+     "kind": "holiday",
+     "label": "Auffahrt",
+     "names": {
+      "en": "Ascension Day",
+      "de": "Auffahrt"
+     }
+    },
+    {
+     "start_date": "2030-06-10",
+     "end_date": "2030-06-10",
+     "kind": "holiday",
+     "label": "Pfingstmontag",
+     "names": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag"
+     }
+    },
+    {
+     "start_date": "2030-06-20",
+     "end_date": "2030-06-20",
+     "kind": "holiday",
+     "label": "Fronleichnam",
+     "names": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2030-07-06",
+     "end_date": "2030-08-18",
+     "kind": "break",
+     "label": "Sommer",
+     "names": {
+      "en": "Summer break",
+      "de": "Sommer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "087c5552-2e62-5cc6-9e85-236f1cb90cd8",
+   "country_code": "CH",
+   "subdivision_code": "CH-NW",
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2030-31",
+   "status": "confirmed",
+   "source_url": "https://www.nw.ch/_docn/456520/Ferien._Schulen_NW_26-27_bis_31-32.pdf",
+   "first_day": "2030-08-19",
+   "last_day": null,
+   "notes": "Automatically extracted from nw.ch (OpenAI gpt-6-luna); 17 of 17 dates found in the document; all dates found in the official document.",
+   "periods": [
+    {
+     "start_date": "2030-09-28",
+     "end_date": "2030-10-13",
+     "kind": "break",
+     "label": "Herbst",
+     "names": {
+      "en": "Autumn break",
+      "de": "Herbst"
+     }
+    },
+    {
+     "start_date": "2030-11-01",
+     "end_date": "2030-11-01",
+     "kind": "holiday",
+     "label": "Allerheiligen",
+     "names": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen"
+     }
+    },
+    {
+     "start_date": "2030-12-08",
+     "end_date": "2030-12-08",
+     "kind": "holiday",
+     "label": "Mariä Empfängnis",
+     "names": {
+      "en": "Immaculate Conception",
+      "de": "Mariä Empfängnis"
+     }
+    },
+    {
+     "start_date": "2030-12-21",
+     "end_date": "2031-01-05",
+     "kind": "break",
+     "label": "Weihnachten",
+     "names": {
+      "en": "Christmas break",
+      "de": "Weihnachten"
+     }
+    },
+    {
+     "start_date": "2031-02-15",
+     "end_date": "2031-03-02",
+     "kind": "break",
+     "label": "Fasnacht",
+     "names": {
+      "en": "Carnival break",
+      "de": "Fasnacht"
+     }
+    },
+    {
+     "start_date": "2031-03-19",
+     "end_date": "2031-03-19",
+     "kind": "holiday",
+     "label": "Josefstag",
+     "names": {
+      "en": "St Joseph's Day",
+      "de": "Josefstag"
+     }
+    },
+    {
+     "start_date": "2031-04-11",
+     "end_date": "2031-04-27",
+     "kind": "break",
+     "label": "Ostern",
+     "names": {
+      "en": "Easter break",
+      "de": "Ostern"
+     }
+    },
+    {
+     "start_date": "2031-05-22",
+     "end_date": "2031-05-22",
+     "kind": "holiday",
+     "label": "Auffahrt",
+     "names": {
+      "en": "Ascension Day",
+      "de": "Auffahrt"
+     }
+    },
+    {
+     "start_date": "2031-06-02",
+     "end_date": "2031-06-02",
+     "kind": "holiday",
+     "label": "Pfingstmontag",
+     "names": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag"
+     }
+    },
+    {
+     "start_date": "2031-06-12",
+     "end_date": "2031-06-12",
+     "kind": "holiday",
+     "label": "Fronleichnam",
+     "names": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2031-07-05",
+     "end_date": "2031-08-17",
+     "kind": "break",
+     "label": "Sommer",
+     "names": {
+      "en": "Summer break",
+      "de": "Sommer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c8155a44-cff9-5bb9-9e1c-1cccb25a5678",
+   "country_code": "CH",
+   "subdivision_code": "CH-GR",
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2026-27",
+   "status": "pending",
+   "source_url": "https://www.gr.ch/de/institutionen/verwaltung/ekud/ahb/bks/uberuns/ferienplan/Seiten/default.aspx",
+   "first_day": "2026-08-17",
+   "last_day": "2027-07-02",
+   "notes": "Automatically extracted from gr.ch (OpenAI gpt-6-luna); 19 of 20 dates found in the document; 1 of 20 dates not found in the document.",
+   "periods": [
+    {
+     "start_date": "2026-10-12",
+     "end_date": "2026-10-23",
+     "kind": "break",
+     "label": "Herbstferien",
+     "names": {
+      "en": "Autumn break",
+      "de": "Herbstferien"
+     }
+    },
+    {
+     "start_date": "2026-11-01",
+     "end_date": "2026-11-01",
+     "kind": "holiday",
+     "label": "Allerheiligen",
+     "names": {
+      "en": "All Saints' Day",
+      "de": "Allerheiligen"
+     }
+    },
+    {
+     "start_date": "2026-12-23",
+     "end_date": "2027-01-05",
+     "kind": "break",
+     "label": "Weihnachtsferien",
+     "names": {
+      "en": "Christmas break",
+      "de": "Weihnachtsferien"
+     }
+    },
+    {
+     "start_date": "2027-03-01",
+     "end_date": "2027-03-05",
+     "kind": "break",
+     "label": "Sportferien",
+     "names": {
+      "en": "Sports break",
+      "de": "Sportferien"
+     }
+    },
+    {
+     "start_date": "2027-03-16",
+     "end_date": "2027-03-17",
+     "kind": "other",
+     "label": "unterrichtsfreie Tage",
+     "names": {
+      "en": "Days without classes",
+      "de": "unterrichtsfreie Tage"
+     }
+    },
+    {
+     "start_date": "2027-03-26",
+     "end_date": "2027-03-29",
+     "kind": "break",
+     "label": "Über Ostern",
+     "names": {
+      "en": "Easter break",
+      "de": "Über Ostern"
+     }
+    },
+    {
+     "start_date": "2027-04-19",
+     "end_date": "2027-04-30",
+     "kind": "break",
+     "label": "Frühlingsferien",
+     "names": {
+      "en": "Spring break",
+      "de": "Frühlingsferien"
+     }
+    },
+    {
+     "start_date": "2027-05-06",
+     "end_date": "2027-05-07",
+     "kind": "break",
+     "label": "Auffahrt und Brückentag",
+     "names": {
+      "en": "Ascension and bridge day",
+      "de": "Auffahrt und Brückentag"
+     }
+    },
+    {
+     "start_date": "2027-05-17",
+     "end_date": "2027-05-17",
+     "kind": "holiday",
+     "label": "Pfingstmontag",
+     "names": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag"
+     }
+    },
+    {
+     "start_date": "2027-06-09",
+     "end_date": "2027-06-11",
+     "kind": "other",
+     "label": "unterrichtsfreie Tage",
+     "names": {
+      "en": "Days without classes",
+      "de": "unterrichtsfreie Tage"
+     }
+    }
+   ]
+  },
+  {
+   "id": "285d131b-a273-51bd-beb7-3a937c713425",
+   "country_code": "CH",
+   "subdivision_code": "CH-TI",
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2029-30",
+   "status": "pending",
+   "source_url": "https://www4.ti.ch/fileadmin/DECS/calendario_scolastico/Calendario_scolastico_2029-2030.pdf",
+   "first_day": "2029-09-03",
+   "last_day": "2030-06-19",
+   "notes": "Automatically extracted from www4.ti.ch (OpenAI gpt-6-luna); 14 of 15 dates found in the document; 1 of 15 dates not found in the document.",
+   "periods": [
+    {
+     "start_date": "2029-10-27",
+     "end_date": "2029-11-04",
+     "kind": "break",
+     "label": "vacanze autunnali",
+     "names": {
+      "en": "Autumn break",
+      "it": "vacanze autunnali"
+     }
+    },
+    {
+     "start_date": "2029-12-22",
+     "end_date": "2030-01-06",
+     "kind": "break",
+     "label": "vacanze di Natale",
+     "names": {
+      "en": "Christmas break",
+      "it": "vacanze di Natale"
+     }
+    },
+    {
+     "start_date": "2030-03-02",
+     "end_date": "2030-03-10",
+     "kind": "break",
+     "label": "vacanze di Carnevale",
+     "names": {
+      "en": "Carnival break",
+      "it": "vacanze di Carnevale"
+     }
+    },
+    {
+     "start_date": "2030-03-19",
+     "end_date": "2030-03-19",
+     "kind": "holiday",
+     "label": "Festa di San Giuseppe",
+     "names": {
+      "en": "Saint Joseph's Day",
+      "it": "Festa di San Giuseppe"
+     }
+    },
+    {
+     "start_date": "2030-04-19",
+     "end_date": "2030-04-28",
+     "kind": "break",
+     "label": "vacanze di Pasqua",
+     "names": {
+      "en": "Easter break",
+      "it": "vacanze di Pasqua"
+     }
+    },
+    {
+     "start_date": "2030-05-01",
+     "end_date": "2030-05-01",
+     "kind": "holiday",
+     "label": "Festa del Lavoro",
+     "names": {
+      "en": "Labour Day",
+      "it": "Festa del Lavoro"
+     }
+    },
+    {
+     "start_date": "2030-05-30",
+     "end_date": "2030-05-30",
+     "kind": "holiday",
+     "label": "Festa dell’Ascensione",
+     "names": {
+      "en": "Ascension Day",
+      "it": "Festa dell’Ascensione"
+     }
+    },
+    {
+     "start_date": "2030-05-31",
+     "end_date": "2030-05-31",
+     "kind": "holiday",
+     "label": "giorno di vacanza",
+     "names": {
+      "en": "School day off",
+      "it": "giorno di vacanza"
+     }
+    },
+    {
+     "start_date": "2030-06-10",
+     "end_date": "2030-06-10",
+     "kind": "holiday",
+     "label": "Lunedì di Pentecoste",
+     "names": {
+      "en": "Whit Monday",
+      "it": "Lunedì di Pentecoste"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b945f080-e5a2-51b0-88a5-b454c887ad28",
+   "country_code": "CH",
+   "subdivision_code": "CH-OW",
+   "authority": "Volksschule (ohne Engelberg), Kantonsschule, Berufs- und Weiterbildungszentrum",
+   "authority_id": "6dec8609-91aa-586b-8825-07b5acc6826d",
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2027-28",
+   "status": "confirmed",
+   "source_url": "https://www.ow.ch/_docn/447910/Schulferienplan_prov__2028-2034.pdf",
+   "first_day": "2027-08-16",
+   "last_day": null,
+   "notes": "Automatically extracted from ow.ch (OpenAI gpt-6-luna); 14 of 14 dates found in the document; all dates found in the official document.",
+   "periods": [
+    {
+     "start_date": "2027-09-25",
+     "end_date": "2027-10-10",
+     "kind": "break",
+     "label": "Herbstferien",
+     "names": {
+      "en": "Autumn break",
+      "de": "Herbstferien"
+     }
+    },
+    {
+     "start_date": "2027-12-24",
+     "end_date": "2028-01-06",
+     "kind": "break",
+     "label": "Weihnachtsferien",
+     "names": {
+      "en": "Christmas break",
+      "de": "Weihnachtsferien"
+     }
+    },
+    {
+     "start_date": "2028-02-19",
+     "end_date": "2028-03-05",
+     "kind": "break",
+     "label": "Fasnachtsferien",
+     "names": {
+      "en": "Carnival break",
+      "de": "Fasnachtsferien"
+     }
+    },
+    {
+     "start_date": "2028-04-14",
+     "end_date": "2028-04-30",
+     "kind": "break",
+     "label": "Osterferien",
+     "names": {
+      "en": "Easter break",
+      "de": "Osterferien"
+     }
+    },
+    {
+     "start_date": "2028-06-05",
+     "end_date": "2028-06-05",
+     "kind": "holiday",
+     "label": "Pfingstmontag",
+     "names": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag"
+     }
+    },
+    {
+     "start_date": "2028-06-15",
+     "end_date": "2028-06-15",
+     "kind": "holiday",
+     "label": "Fronleichnam",
+     "names": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2028-06-16",
+     "end_date": "2028-06-16",
+     "kind": "other",
+     "label": "Brückentag nach Fronleichnam",
+     "names": {
+      "en": "Day off after Corpus Christi",
+      "de": "Brückentag nach Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2028-07-08",
+     "end_date": "2028-08-20",
+     "kind": "break",
+     "label": "Sommerferien",
+     "names": {
+      "en": "Summer break",
+      "de": "Sommerferien"
+     }
+    }
+   ]
+  },
+  {
+   "id": "7767076a-24b8-5249-b8ff-b226db20ff88",
+   "country_code": "CH",
+   "subdivision_code": "CH-OW",
+   "authority": "Volksschule (ohne Engelberg), Kantonsschule, Berufs- und Weiterbildungszentrum",
+   "authority_id": "6dec8609-91aa-586b-8825-07b5acc6826d",
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2028-29",
+   "status": "confirmed",
+   "source_url": "https://www.ow.ch/_docn/447910/Schulferienplan_prov__2028-2034.pdf",
+   "first_day": "2028-08-21",
+   "last_day": null,
+   "notes": "Automatically extracted from ow.ch (OpenAI gpt-6-luna); 14 of 14 dates found in the document; all dates found in the official document.",
+   "periods": [
+    {
+     "start_date": "2028-09-30",
+     "end_date": "2028-10-15",
+     "kind": "break",
+     "label": "Herbstferien",
+     "names": {
+      "en": "Autumn break",
+      "de": "Herbstferien"
+     }
+    },
+    {
+     "start_date": "2028-12-23",
+     "end_date": "2029-01-07",
+     "kind": "break",
+     "label": "Weihnachtsferien",
+     "names": {
+      "en": "Christmas break",
+      "de": "Weihnachtsferien"
+     }
+    },
+    {
+     "start_date": "2029-02-03",
+     "end_date": "2029-02-18",
+     "kind": "break",
+     "label": "Fasnachtsferien",
+     "names": {
+      "en": "Carnival break",
+      "de": "Fasnachtsferien"
+     }
+    },
+    {
+     "start_date": "2029-03-30",
+     "end_date": "2029-04-15",
+     "kind": "break",
+     "label": "Osterferien",
+     "names": {
+      "en": "Easter break",
+      "de": "Osterferien"
+     }
+    },
+    {
+     "start_date": "2029-05-21",
+     "end_date": "2029-05-21",
+     "kind": "holiday",
+     "label": "Pfingstmontag",
+     "names": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag"
+     }
+    },
+    {
+     "start_date": "2029-05-31",
+     "end_date": "2029-05-31",
+     "kind": "holiday",
+     "label": "Fronleichnam",
+     "names": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2029-06-01",
+     "end_date": "2029-06-01",
+     "kind": "other",
+     "label": "Brückentag nach Fronleichnam",
+     "names": {
+      "en": "Day off after Corpus Christi",
+      "de": "Brückentag nach Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2029-07-07",
+     "end_date": "2029-08-19",
+     "kind": "break",
+     "label": "Sommerferien",
+     "names": {
+      "en": "Summer break",
+      "de": "Sommerferien"
+     }
+    }
+   ]
+  },
+  {
+   "id": "807d5a69-5c03-5497-992d-cf14b2d00d01",
+   "country_code": "CH",
+   "subdivision_code": "CH-OW",
+   "authority": "Volksschule (ohne Engelberg), Kantonsschule, Berufs- und Weiterbildungszentrum",
+   "authority_id": "6dec8609-91aa-586b-8825-07b5acc6826d",
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2029-30",
+   "status": "confirmed",
+   "source_url": "https://www.ow.ch/_docn/447910/Schulferienplan_prov__2028-2034.pdf",
+   "first_day": "2029-08-20",
+   "last_day": null,
+   "notes": "Automatically extracted from ow.ch (OpenAI gpt-6-luna); 14 of 14 dates found in the document; all dates found in the official document.",
+   "periods": [
+    {
+     "start_date": "2029-09-29",
+     "end_date": "2029-10-14",
+     "kind": "break",
+     "label": "Herbstferien",
+     "names": {
+      "en": "Autumn break",
+      "de": "Herbstferien"
+     }
+    },
+    {
+     "start_date": "2029-12-22",
+     "end_date": "2030-01-06",
+     "kind": "break",
+     "label": "Weihnachtsferien",
+     "names": {
+      "en": "Christmas break",
+      "de": "Weihnachtsferien"
+     }
+    },
+    {
+     "start_date": "2030-02-23",
+     "end_date": "2030-03-10",
+     "kind": "break",
+     "label": "Fasnachtsferien",
+     "names": {
+      "en": "Carnival break",
+      "de": "Fasnachtsferien"
+     }
+    },
+    {
+     "start_date": "2030-04-19",
+     "end_date": "2030-05-05",
+     "kind": "break",
+     "label": "Osterferien",
+     "names": {
+      "en": "Easter break",
+      "de": "Osterferien"
+     }
+    },
+    {
+     "start_date": "2030-06-10",
+     "end_date": "2030-06-10",
+     "kind": "holiday",
+     "label": "Pfingstmontag",
+     "names": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag"
+     }
+    },
+    {
+     "start_date": "2030-06-20",
+     "end_date": "2030-06-20",
+     "kind": "holiday",
+     "label": "Fronleichnam",
+     "names": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2030-06-21",
+     "end_date": "2030-06-21",
+     "kind": "other",
+     "label": "Brückentag nach Fronleichnam",
+     "names": {
+      "en": "Day off after Corpus Christi",
+      "de": "Brückentag nach Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2030-07-06",
+     "end_date": "2030-08-18",
+     "kind": "break",
+     "label": "Sommerferien",
+     "names": {
+      "en": "Summer break",
+      "de": "Sommerferien"
+     }
+    }
+   ]
+  },
+  {
+   "id": "1847ee2e-9287-532f-ac3f-474fc3a29dc8",
+   "country_code": "CH",
+   "subdivision_code": "CH-OW",
+   "authority": "Volksschule (ohne Engelberg), Kantonsschule, Berufs- und Weiterbildungszentrum",
+   "authority_id": "6dec8609-91aa-586b-8825-07b5acc6826d",
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2030-31",
+   "status": "confirmed",
+   "source_url": "https://www.ow.ch/_docn/447910/Schulferienplan_prov__2028-2034.pdf",
+   "first_day": "2030-08-19",
+   "last_day": null,
+   "notes": "Automatically extracted from ow.ch (OpenAI gpt-6-luna); 14 of 14 dates found in the document; all dates found in the official document.",
+   "periods": [
+    {
+     "start_date": "2030-09-28",
+     "end_date": "2030-10-13",
+     "kind": "break",
+     "label": "Herbstferien",
+     "names": {
+      "en": "Autumn break",
+      "de": "Herbstferien"
+     }
+    },
+    {
+     "start_date": "2030-12-21",
+     "end_date": "2031-01-05",
+     "kind": "break",
+     "label": "Weihnachtsferien",
+     "names": {
+      "en": "Christmas break",
+      "de": "Weihnachtsferien"
+     }
+    },
+    {
+     "start_date": "2031-02-15",
+     "end_date": "2031-03-02",
+     "kind": "break",
+     "label": "Fasnachtsferien",
+     "names": {
+      "en": "Carnival break",
+      "de": "Fasnachtsferien"
+     }
+    },
+    {
+     "start_date": "2031-04-11",
+     "end_date": "2031-04-27",
+     "kind": "break",
+     "label": "Osterferien",
+     "names": {
+      "en": "Easter break",
+      "de": "Osterferien"
+     }
+    },
+    {
+     "start_date": "2031-06-02",
+     "end_date": "2031-06-02",
+     "kind": "holiday",
+     "label": "Pfingstmontag",
+     "names": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag"
+     }
+    },
+    {
+     "start_date": "2031-06-12",
+     "end_date": "2031-06-12",
+     "kind": "holiday",
+     "label": "Fronleichnam",
+     "names": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2031-06-13",
+     "end_date": "2031-06-13",
+     "kind": "other",
+     "label": "Brückentag nach Fronleichnam",
+     "names": {
+      "en": "Day off after Corpus Christi",
+      "de": "Brückentag nach Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2031-07-05",
+     "end_date": "2031-08-17",
+     "kind": "break",
+     "label": "Sommerferien",
+     "names": {
+      "en": "Summer break",
+      "de": "Sommerferien"
+     }
+    }
+   ]
+  },
+  {
+   "id": "1ee5d5b5-4827-57be-9785-723ea14c4f29",
+   "country_code": "CH",
+   "subdivision_code": "CH-OW",
+   "authority": "Volksschule Engelberg, Gymnasium Stiftsschule Engelberg",
+   "authority_id": "7fd73c2c-faf9-577f-94c4-0150a0aaa0e8",
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2027-28",
+   "status": "confirmed",
+   "source_url": "https://www.ow.ch/_docn/447910/Schulferienplan_prov__2028-2034.pdf",
+   "first_day": "2027-08-09",
+   "last_day": null,
+   "notes": "Automatically extracted from ow.ch (OpenAI gpt-6-luna); 20 of 20 dates found in the document; all dates found in the official document.",
+   "periods": [
+    {
+     "start_date": "2027-08-15",
+     "end_date": "2027-08-15",
+     "kind": "holiday",
+     "label": "M. Himmelfahrt",
+     "names": {
+      "en": "Assumption Day",
+      "de": "M. Himmelfahrt"
+     }
+    },
+    {
+     "start_date": "2027-09-25",
+     "end_date": "2027-09-25",
+     "kind": "holiday",
+     "label": "Bruder Klaus",
+     "names": {
+      "en": "St. Nicholas of Flüe Day",
+      "de": "Bruder Klaus"
+     }
+    },
+    {
+     "start_date": "2027-10-02",
+     "end_date": "2027-10-24",
+     "kind": "break",
+     "label": "Herbstferien",
+     "names": {
+      "en": "Autumn break",
+      "de": "Herbstferien"
+     }
+    },
+    {
+     "start_date": "2027-11-01",
+     "end_date": "2027-11-01",
+     "kind": "holiday",
+     "label": "Allerheiligen",
+     "names": {
+      "en": "All Saints’ Day",
+      "de": "Allerheiligen"
+     }
+    },
+    {
+     "start_date": "2027-12-08",
+     "end_date": "2027-12-08",
+     "kind": "holiday",
+     "label": "M. Empfängnis",
+     "names": {
+      "en": "Immaculate Conception",
+      "de": "M. Empfängnis"
+     }
+    },
+    {
+     "start_date": "2027-12-24",
+     "end_date": "2028-01-06",
+     "kind": "break",
+     "label": "Weihnachtsferien",
+     "names": {
+      "en": "Christmas break",
+      "de": "Weihnachtsferien"
+     }
+    },
+    {
+     "start_date": "2028-02-24",
+     "end_date": "2028-03-05",
+     "kind": "break",
+     "label": "Fasnachtsferien",
+     "names": {
+      "en": "Carnival break",
+      "de": "Fasnachtsferien"
+     }
+    },
+    {
+     "start_date": "2028-03-21",
+     "end_date": "2028-03-21",
+     "kind": "holiday",
+     "label": "Hl. Benedikt",
+     "names": {
+      "en": "St. Benedict’s Day",
+      "de": "Hl. Benedikt"
+     }
+    },
+    {
+     "start_date": "2028-04-14",
+     "end_date": "2028-04-30",
+     "kind": "break",
+     "label": "Osterferien",
+     "names": {
+      "en": "Easter break",
+      "de": "Osterferien"
+     }
+    },
+    {
+     "start_date": "2028-05-25",
+     "end_date": "2028-05-25",
+     "kind": "holiday",
+     "label": "Auffahrt",
+     "names": {
+      "en": "Ascension Day",
+      "de": "Auffahrt"
+     }
+    },
+    {
+     "start_date": "2028-05-26",
+     "end_date": "2028-05-26",
+     "kind": "other",
+     "label": "Brückentag nach Auffahrt",
+     "names": {
+      "en": "Day off after Ascension",
+      "de": "Brückentag nach Auffahrt"
+     }
+    },
+    {
+     "start_date": "2028-06-05",
+     "end_date": "2028-06-05",
+     "kind": "holiday",
+     "label": "Pfingstmontag",
+     "names": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag"
+     }
+    },
+    {
+     "start_date": "2028-06-15",
+     "end_date": "2028-06-15",
+     "kind": "holiday",
+     "label": "Fronleichnam",
+     "names": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2028-07-01",
+     "end_date": "2028-08-13",
+     "kind": "break",
+     "label": "Sommerferien",
+     "names": {
+      "en": "Summer break",
+      "de": "Sommerferien"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ce59ddd1-0dd9-5eaf-812e-e20b163288d5",
+   "country_code": "CH",
+   "subdivision_code": "CH-OW",
+   "authority": "Volksschule Engelberg, Gymnasium Stiftsschule Engelberg",
+   "authority_id": "7fd73c2c-faf9-577f-94c4-0150a0aaa0e8",
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2028-29",
+   "status": "confirmed",
+   "source_url": "https://www.ow.ch/_docn/447910/Schulferienplan_prov__2028-2034.pdf",
+   "first_day": "2028-08-14",
+   "last_day": null,
+   "notes": "Automatically extracted from ow.ch (OpenAI gpt-6-luna); 20 of 20 dates found in the document; all dates found in the official document.",
+   "periods": [
+    {
+     "start_date": "2028-08-15",
+     "end_date": "2028-08-15",
+     "kind": "holiday",
+     "label": "M. Himmelfahrt",
+     "names": {
+      "en": "Assumption Day",
+      "de": "M. Himmelfahrt"
+     }
+    },
+    {
+     "start_date": "2028-09-25",
+     "end_date": "2028-09-25",
+     "kind": "holiday",
+     "label": "Bruder Klaus",
+     "names": {
+      "en": "St. Nicholas of Flüe Day",
+      "de": "Bruder Klaus"
+     }
+    },
+    {
+     "start_date": "2028-10-07",
+     "end_date": "2028-10-29",
+     "kind": "break",
+     "label": "Herbstferien",
+     "names": {
+      "en": "Autumn break",
+      "de": "Herbstferien"
+     }
+    },
+    {
+     "start_date": "2028-11-01",
+     "end_date": "2028-11-01",
+     "kind": "holiday",
+     "label": "Allerheiligen",
+     "names": {
+      "en": "All Saints’ Day",
+      "de": "Allerheiligen"
+     }
+    },
+    {
+     "start_date": "2028-12-08",
+     "end_date": "2028-12-08",
+     "kind": "holiday",
+     "label": "M. Empfängnis",
+     "names": {
+      "en": "Immaculate Conception",
+      "de": "M. Empfängnis"
+     }
+    },
+    {
+     "start_date": "2028-12-23",
+     "end_date": "2029-01-07",
+     "kind": "break",
+     "label": "Weihnachtsferien",
+     "names": {
+      "en": "Christmas break",
+      "de": "Weihnachtsferien"
+     }
+    },
+    {
+     "start_date": "2029-02-08",
+     "end_date": "2029-02-18",
+     "kind": "break",
+     "label": "Fasnachtsferien",
+     "names": {
+      "en": "Carnival break",
+      "de": "Fasnachtsferien"
+     }
+    },
+    {
+     "start_date": "2029-03-21",
+     "end_date": "2029-03-21",
+     "kind": "holiday",
+     "label": "Hl. Benedikt",
+     "names": {
+      "en": "St. Benedict’s Day",
+      "de": "Hl. Benedikt"
+     }
+    },
+    {
+     "start_date": "2029-03-30",
+     "end_date": "2029-04-15",
+     "kind": "break",
+     "label": "Osterferien",
+     "names": {
+      "en": "Easter break",
+      "de": "Osterferien"
+     }
+    },
+    {
+     "start_date": "2029-05-10",
+     "end_date": "2029-05-10",
+     "kind": "holiday",
+     "label": "Auffahrt",
+     "names": {
+      "en": "Ascension Day",
+      "de": "Auffahrt"
+     }
+    },
+    {
+     "start_date": "2029-05-11",
+     "end_date": "2029-05-11",
+     "kind": "other",
+     "label": "Brückentag nach Auffahrt",
+     "names": {
+      "en": "Day off after Ascension",
+      "de": "Brückentag nach Auffahrt"
+     }
+    },
+    {
+     "start_date": "2029-05-21",
+     "end_date": "2029-05-21",
+     "kind": "holiday",
+     "label": "Pfingstmontag",
+     "names": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag"
+     }
+    },
+    {
+     "start_date": "2029-05-31",
+     "end_date": "2029-05-31",
+     "kind": "holiday",
+     "label": "Fronleichnam",
+     "names": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2029-06-30",
+     "end_date": "2029-08-12",
+     "kind": "break",
+     "label": "Sommerferien",
+     "names": {
+      "en": "Summer break",
+      "de": "Sommerferien"
+     }
+    }
+   ]
+  },
+  {
+   "id": "0d87670b-4d12-5070-bca1-0c9d010c6716",
+   "country_code": "CH",
+   "subdivision_code": "CH-OW",
+   "authority": "Volksschule Engelberg, Gymnasium Stiftsschule Engelberg",
+   "authority_id": "7fd73c2c-faf9-577f-94c4-0150a0aaa0e8",
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2029-30",
+   "status": "confirmed",
+   "source_url": "https://www.ow.ch/_docn/447910/Schulferienplan_prov__2028-2034.pdf",
+   "first_day": "2029-08-13",
+   "last_day": null,
+   "notes": "Automatically extracted from ow.ch (OpenAI gpt-6-luna); 20 of 20 dates found in the document; all dates found in the official document.",
+   "periods": [
+    {
+     "start_date": "2029-08-15",
+     "end_date": "2029-08-15",
+     "kind": "holiday",
+     "label": "M. Himmelfahrt",
+     "names": {
+      "en": "Assumption Day",
+      "de": "M. Himmelfahrt"
+     }
+    },
+    {
+     "start_date": "2029-09-25",
+     "end_date": "2029-09-25",
+     "kind": "holiday",
+     "label": "Bruder Klaus",
+     "names": {
+      "en": "St. Nicholas of Flüe Day",
+      "de": "Bruder Klaus"
+     }
+    },
+    {
+     "start_date": "2029-10-06",
+     "end_date": "2029-10-28",
+     "kind": "break",
+     "label": "Herbstferien",
+     "names": {
+      "en": "Autumn break",
+      "de": "Herbstferien"
+     }
+    },
+    {
+     "start_date": "2029-11-01",
+     "end_date": "2029-11-01",
+     "kind": "holiday",
+     "label": "Allerheiligen",
+     "names": {
+      "en": "All Saints’ Day",
+      "de": "Allerheiligen"
+     }
+    },
+    {
+     "start_date": "2029-12-08",
+     "end_date": "2029-12-08",
+     "kind": "holiday",
+     "label": "M. Empfängnis",
+     "names": {
+      "en": "Immaculate Conception",
+      "de": "M. Empfängnis"
+     }
+    },
+    {
+     "start_date": "2029-12-22",
+     "end_date": "2030-01-06",
+     "kind": "break",
+     "label": "Weihnachtsferien",
+     "names": {
+      "en": "Christmas break",
+      "de": "Weihnachtsferien"
+     }
+    },
+    {
+     "start_date": "2030-02-28",
+     "end_date": "2030-03-10",
+     "kind": "break",
+     "label": "Fasnachtsferien",
+     "names": {
+      "en": "Carnival break",
+      "de": "Fasnachtsferien"
+     }
+    },
+    {
+     "start_date": "2030-03-21",
+     "end_date": "2030-03-21",
+     "kind": "holiday",
+     "label": "Hl. Benedikt",
+     "names": {
+      "en": "St. Benedict’s Day",
+      "de": "Hl. Benedikt"
+     }
+    },
+    {
+     "start_date": "2030-04-19",
+     "end_date": "2030-05-05",
+     "kind": "break",
+     "label": "Osterferien",
+     "names": {
+      "en": "Easter break",
+      "de": "Osterferien"
+     }
+    },
+    {
+     "start_date": "2030-05-30",
+     "end_date": "2030-05-30",
+     "kind": "holiday",
+     "label": "Auffahrt",
+     "names": {
+      "en": "Ascension Day",
+      "de": "Auffahrt"
+     }
+    },
+    {
+     "start_date": "2030-05-31",
+     "end_date": "2030-05-31",
+     "kind": "other",
+     "label": "Brückentag nach Auffahrt",
+     "names": {
+      "en": "Day off after Ascension",
+      "de": "Brückentag nach Auffahrt"
+     }
+    },
+    {
+     "start_date": "2030-06-10",
+     "end_date": "2030-06-10",
+     "kind": "holiday",
+     "label": "Pfingstmontag",
+     "names": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag"
+     }
+    },
+    {
+     "start_date": "2030-06-20",
+     "end_date": "2030-06-20",
+     "kind": "holiday",
+     "label": "Fronleichnam",
+     "names": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2030-06-29",
+     "end_date": "2030-08-11",
+     "kind": "break",
+     "label": "Sommerferien",
+     "names": {
+      "en": "Summer break",
+      "de": "Sommerferien"
+     }
+    }
+   ]
+  },
+  {
+   "id": "58c651fb-403b-554f-958a-ec583eabdfda",
+   "country_code": "CH",
+   "subdivision_code": "CH-OW",
+   "authority": "Volksschule Engelberg, Gymnasium Stiftsschule Engelberg",
+   "authority_id": "7fd73c2c-faf9-577f-94c4-0150a0aaa0e8",
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2030-31",
+   "status": "confirmed",
+   "source_url": "https://www.ow.ch/_docn/447910/Schulferienplan_prov__2028-2034.pdf",
+   "first_day": "2030-08-12",
+   "last_day": null,
+   "notes": "Automatically extracted from ow.ch (OpenAI gpt-6-luna); 20 of 20 dates found in the document; all dates found in the official document.",
+   "periods": [
+    {
+     "start_date": "2030-08-15",
+     "end_date": "2030-08-15",
+     "kind": "holiday",
+     "label": "M. Himmelfahrt",
+     "names": {
+      "en": "Assumption Day",
+      "de": "M. Himmelfahrt"
+     }
+    },
+    {
+     "start_date": "2030-09-25",
+     "end_date": "2030-09-25",
+     "kind": "holiday",
+     "label": "Bruder Klaus",
+     "names": {
+      "en": "St. Nicholas of Flüe Day",
+      "de": "Bruder Klaus"
+     }
+    },
+    {
+     "start_date": "2030-10-05",
+     "end_date": "2030-10-27",
+     "kind": "break",
+     "label": "Herbstferien",
+     "names": {
+      "en": "Autumn break",
+      "de": "Herbstferien"
+     }
+    },
+    {
+     "start_date": "2030-11-01",
+     "end_date": "2030-11-01",
+     "kind": "holiday",
+     "label": "Allerheiligen",
+     "names": {
+      "en": "All Saints’ Day",
+      "de": "Allerheiligen"
+     }
+    },
+    {
+     "start_date": "2030-12-08",
+     "end_date": "2030-12-08",
+     "kind": "holiday",
+     "label": "M. Empfängnis",
+     "names": {
+      "en": "Immaculate Conception",
+      "de": "M. Empfängnis"
+     }
+    },
+    {
+     "start_date": "2030-12-21",
+     "end_date": "2031-01-05",
+     "kind": "break",
+     "label": "Weihnachtsferien",
+     "names": {
+      "en": "Christmas break",
+      "de": "Weihnachtsferien"
+     }
+    },
+    {
+     "start_date": "2031-02-20",
+     "end_date": "2031-03-02",
+     "kind": "break",
+     "label": "Fasnachtsferien",
+     "names": {
+      "en": "Carnival break",
+      "de": "Fasnachtsferien"
+     }
+    },
+    {
+     "start_date": "2031-03-21",
+     "end_date": "2031-03-21",
+     "kind": "holiday",
+     "label": "Hl. Benedikt",
+     "names": {
+      "en": "St. Benedict’s Day",
+      "de": "Hl. Benedikt"
+     }
+    },
+    {
+     "start_date": "2031-04-11",
+     "end_date": "2031-04-27",
+     "kind": "break",
+     "label": "Osterferien",
+     "names": {
+      "en": "Easter break",
+      "de": "Osterferien"
+     }
+    },
+    {
+     "start_date": "2031-05-22",
+     "end_date": "2031-05-22",
+     "kind": "holiday",
+     "label": "Auffahrt",
+     "names": {
+      "en": "Ascension Day",
+      "de": "Auffahrt"
+     }
+    },
+    {
+     "start_date": "2031-05-23",
+     "end_date": "2031-05-23",
+     "kind": "other",
+     "label": "Brückentag nach Auffahrt",
+     "names": {
+      "en": "Day off after Ascension",
+      "de": "Brückentag nach Auffahrt"
+     }
+    },
+    {
+     "start_date": "2031-06-02",
+     "end_date": "2031-06-02",
+     "kind": "holiday",
+     "label": "Pfingstmontag",
+     "names": {
+      "en": "Whit Monday",
+      "de": "Pfingstmontag"
+     }
+    },
+    {
+     "start_date": "2031-06-12",
+     "end_date": "2031-06-12",
+     "kind": "holiday",
+     "label": "Fronleichnam",
+     "names": {
+      "en": "Corpus Christi",
+      "de": "Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2031-06-28",
+     "end_date": "2031-08-10",
+     "kind": "break",
+     "label": "Sommerferien",
+     "names": {
+      "en": "Summer break",
+      "de": "Sommerferien"
+     }
+    }
+   ]
+  },
+  {
+   "id": "6e4bf50c-956a-5e4e-9dcb-1a7238a589cc",
+   "country_code": "CH",
+   "subdivision_code": "CH-AR",
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2028-29",
+   "status": "confirmed",
+   "source_url": "https://ar.ch/fileadmin/user_upload/Departement_Bildung_Kultur/Amt_fuer_Volksschule/eHandbuch_Volksschule/2026-06-23_FerienrichtdatenVolksschulenAppenzellAusserrhoden_v1.3.pdf",
+   "first_day": "2028-08-14",
+   "last_day": null,
+   "notes": "Automatically extracted from ar.ch (OpenAI gpt-6-luna); 9 of 9 dates found in the document; all dates found in the official document.",
+   "periods": [
+    {
+     "start_date": "2028-10-09",
+     "end_date": "2028-10-20",
+     "kind": "break",
+     "label": "Herbstferien",
+     "names": {
+      "en": "Autumn break",
+      "de": "Herbstferien"
+     }
+    },
+    {
+     "start_date": "2028-12-25",
+     "end_date": "2029-01-05",
+     "kind": "break",
+     "label": "Weihnachtsferien",
+     "names": {
+      "en": "Christmas break",
+      "de": "Weihnachtsferien"
+     }
+    },
+    {
+     "start_date": "2029-04-09",
+     "end_date": "2029-04-20",
+     "kind": "break",
+     "label": "Frühlingsferien",
+     "names": {
+      "en": "Spring break",
+      "de": "Frühlingsferien"
+     }
+    },
+    {
+     "start_date": "2029-07-09",
+     "end_date": "2029-08-10",
+     "kind": "break",
+     "label": "Sommerferien",
+     "names": {
+      "en": "Summer break",
+      "de": "Sommerferien"
+     }
+    }
+   ]
+  },
+  {
+   "id": "5fb0b912-2f78-5521-a4d8-516395ae9350",
+   "country_code": "GB",
+   "subdivision_code": "GB-ENG",
+   "authority": "Surrey County Council",
+   "authority_id": "dbc9b317-d4af-57cd-bc2f-2d491d803c02",
+   "authority_kind": "local_authority",
+   "authority_ext": {},
+   "school_year": "2027-28",
+   "status": "confirmed",
+   "source_url": "https://www.surreycc.gov.uk/schools-and-learning/schools/term-dates",
+   "first_day": "2027-09-01",
+   "last_day": "2028-07-19",
+   "notes": "Automatically extracted from surreycc.gov.uk (OpenAI gpt-6-luna); 8 of 12 dates found in the document; agrees with editorial.",
+   "periods": [
+    {
+     "start_date": "2027-10-25",
+     "end_date": "2027-10-29",
+     "kind": "break",
+     "label": "Autumn half term",
+     "names": {
+      "en": "Autumn half term"
+     }
+    },
+    {
+     "start_date": "2027-12-22",
+     "end_date": "2028-01-03",
+     "kind": "break",
+     "label": "Christmas holidays",
+     "names": {
+      "en": "Christmas holidays"
+     }
+    },
+    {
+     "start_date": "2028-02-14",
+     "end_date": "2028-02-18",
+     "kind": "break",
+     "label": "Spring half term",
+     "names": {
+      "en": "Spring half term"
+     }
+    },
+    {
+     "start_date": "2028-04-01",
+     "end_date": "2028-04-17",
+     "kind": "break",
+     "label": "Easter holidays",
+     "names": {
+      "en": "Easter holidays"
+     }
+    },
+    {
+     "start_date": "2028-05-29",
+     "end_date": "2028-06-02",
+     "kind": "break",
+     "label": "Summer half term",
+     "names": {
+      "en": "Summer half term"
+     }
+    }
+   ]
+  },
+  {
+   "id": "31cea228-525c-5202-bd71-bb1c397ca184",
+   "country_code": "IT",
+   "subdivision_code": "IT-62",
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2026-27",
+   "status": "pending",
+   "source_url": "https://www.regione.lazio.it/sites/default/files/documentazione/2026/SCU-CIR-143880-11-02-2026-Schema-calendario-scolastico-2026-2027.pdf",
+   "first_day": "2026-09-15",
+   "last_day": "2027-06-08",
+   "notes": "Automatically extracted from regione.lazio.it (OpenAI gpt-6-luna); 4 of 6 dates found in the document; 2 of 6 dates not found in the document.",
+   "periods": [
+    {
+     "start_date": "2026-12-23",
+     "end_date": "2027-01-06",
+     "kind": "break",
+     "label": "Vacanze di Natale",
+     "names": {
+      "en": "Christmas break",
+      "it": "Vacanze di Natale"
+     }
+    },
+    {
+     "start_date": "2027-03-25",
+     "end_date": "2027-03-30",
+     "kind": "break",
+     "label": "Vacanze di Pasqua",
+     "names": {
+      "en": "Easter break",
+      "it": "Vacanze di Pasqua"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b9f55b0f-d5d1-5faf-8ff3-7a6f96daf02b",
+   "country_code": "IT",
+   "subdivision_code": "IT-82",
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2026-27",
+   "status": "pending",
+   "source_url": "https://www.regione.sicilia.it/system/files/2026-04/1396%20DA%20del%2001_04_2026%20determinazione%20calendario%20scolastico%20nelle%20scuole%20di%20ogni%20ordine%20e%20grado%20operanti%20in%20Sicilia%20a.s.%202026_2027_2.pdf",
+   "first_day": "2026-09-15",
+   "last_day": "2027-06-10",
+   "notes": "Automatically extracted from regione.sicilia.it (OpenAI gpt-6-luna); 17 of 19 dates found in the document; 2 of 19 dates not found in the document.",
+   "periods": [
+    {
+     "start_date": "2026-11-01",
+     "end_date": "2026-11-01",
+     "kind": "holiday",
+     "label": "Ognissanti",
+     "names": {
+      "en": "All Saints' Day",
+      "it": "Ognissanti"
+     }
+    },
+    {
+     "start_date": "2026-11-02",
+     "end_date": "2026-11-02",
+     "kind": "holiday",
+     "label": "Vacanza del 2 novembre",
+     "names": {
+      "en": "November 2 day off",
+      "it": "Vacanza del 2 novembre"
+     }
+    },
+    {
+     "start_date": "2026-12-07",
+     "end_date": "2026-12-07",
+     "kind": "holiday",
+     "label": "Vacanza del 7 dicembre",
+     "names": {
+      "en": "December 7 day off",
+      "it": "Vacanza del 7 dicembre"
+     }
+    },
+    {
+     "start_date": "2026-12-08",
+     "end_date": "2026-12-08",
+     "kind": "holiday",
+     "label": "Immacolata Concezione",
+     "names": {
+      "en": "Immaculate Conception",
+      "it": "Immacolata Concezione"
+     }
+    },
+    {
+     "start_date": "2026-12-23",
+     "end_date": "2027-01-07",
+     "kind": "break",
+     "label": "Vacanze di Natale",
+     "names": {
+      "en": "Christmas break",
+      "it": "Vacanze di Natale"
+     }
+    },
+    {
+     "start_date": "2026-12-25",
+     "end_date": "2026-12-25",
+     "kind": "holiday",
+     "label": "Natale",
+     "names": {
+      "en": "Christmas Day",
+      "it": "Natale"
+     }
+    },
+    {
+     "start_date": "2026-12-26",
+     "end_date": "2026-12-26",
+     "kind": "holiday",
+     "label": "Santo Stefano",
+     "names": {
+      "en": "St Stephen's Day",
+      "it": "Santo Stefano"
+     }
+    },
+    {
+     "start_date": "2027-01-01",
+     "end_date": "2027-01-01",
+     "kind": "holiday",
+     "label": "Primo dell'anno",
+     "names": {
+      "en": "New Year's Day",
+      "it": "Primo dell'anno"
+     }
+    },
+    {
+     "start_date": "2027-01-06",
+     "end_date": "2027-01-06",
+     "kind": "holiday",
+     "label": "Epifania",
+     "names": {
+      "en": "Epiphany",
+      "it": "Epifania"
+     }
+    },
+    {
+     "start_date": "2027-03-25",
+     "end_date": "2027-03-30",
+     "kind": "break",
+     "label": "Vacanze di Pasqua",
+     "names": {
+      "en": "Easter break",
+      "it": "Vacanze di Pasqua"
+     }
+    },
+    {
+     "start_date": "2027-03-28",
+     "end_date": "2027-03-28",
+     "kind": "holiday",
+     "label": "Pasqua",
+     "names": {
+      "en": "Easter Sunday",
+      "it": "Pasqua"
+     }
+    },
+    {
+     "start_date": "2027-03-29",
+     "end_date": "2027-03-29",
+     "kind": "holiday",
+     "label": "Lunedì dell'Angelo",
+     "names": {
+      "en": "Easter Monday",
+      "it": "Lunedì dell'Angelo"
+     }
+    },
+    {
+     "start_date": "2027-04-25",
+     "end_date": "2027-04-25",
+     "kind": "holiday",
+     "label": "Festa della Liberazione",
+     "names": {
+      "en": "Liberation Day",
+      "it": "Festa della Liberazione"
+     }
+    },
+    {
+     "start_date": "2027-05-01",
+     "end_date": "2027-05-01",
+     "kind": "holiday",
+     "label": "Festa del Lavoro",
+     "names": {
+      "en": "Labour Day",
+      "it": "Festa del Lavoro"
+     }
+    },
+    {
+     "start_date": "2027-06-02",
+     "end_date": "2027-06-02",
+     "kind": "holiday",
+     "label": "Festa della Repubblica",
+     "names": {
+      "en": "Republic Day",
+      "it": "Festa della Repubblica"
+     }
+    }
+   ]
+  },
+  {
+   "id": "3a12e594-bb03-507a-997e-2bd67405e8a5",
+   "country_code": "IT",
+   "subdivision_code": "IT-42",
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2026-27",
+   "status": "pending",
+   "source_url": "https://www.regione.liguria.it/homepage-giunta/item/46462-calendario-scolastico-2026-2027.html",
+   "first_day": "2026-09-14",
+   "last_day": "2027-06-08",
+   "notes": "Automatically extracted from regione.liguria.it (OpenAI gpt-6-luna); 14 of 15 dates found in the document; 1 of 15 dates not found in the document.",
+   "periods": [
+    {
+     "start_date": "2026-10-04",
+     "end_date": "2026-10-04",
+     "kind": "holiday",
+     "label": "Festa di San Francesco",
+     "names": {
+      "en": "Feast of Saint Francis",
+      "it": "Festa di San Francesco"
+     }
+    },
+    {
+     "start_date": "2026-11-01",
+     "end_date": "2026-11-01",
+     "kind": "holiday",
+     "label": "Ognissanti",
+     "names": {
+      "en": "All Saints' Day",
+      "it": "Ognissanti"
+     }
+    },
+    {
+     "start_date": "2026-12-07",
+     "end_date": "2026-12-08",
+     "kind": "break",
+     "label": "Festa dell'Immacolata",
+     "names": {
+      "en": "Immaculate Conception break",
+      "it": "Festa dell'Immacolata"
+     }
+    },
+    {
+     "start_date": "2026-12-23",
+     "end_date": "2027-01-06",
+     "kind": "break",
+     "label": "Vacanze natalizie ed Epifania",
+     "names": {
+      "en": "Christmas and Epiphany break",
+      "it": "Vacanze natalizie ed Epifania"
+     }
+    },
+    {
+     "start_date": "2027-02-08",
+     "end_date": "2027-02-09",
+     "kind": "break",
+     "label": "Carnevale",
+     "names": {
+      "en": "Carnival break",
+      "it": "Carnevale"
+     }
+    },
+    {
+     "start_date": "2027-03-25",
+     "end_date": "2027-03-30",
+     "kind": "break",
+     "label": "Vacanze pasquali",
+     "names": {
+      "en": "Easter break",
+      "it": "Vacanze pasquali"
+     }
+    },
+    {
+     "start_date": "2027-04-25",
+     "end_date": "2027-04-25",
+     "kind": "holiday",
+     "label": "Festa della Liberazione",
+     "names": {
+      "en": "Liberation Day",
+      "it": "Festa della Liberazione"
+     }
+    },
+    {
+     "start_date": "2027-05-01",
+     "end_date": "2027-05-01",
+     "kind": "holiday",
+     "label": "Festa del lavoro",
+     "names": {
+      "en": "Labour Day",
+      "it": "Festa del lavoro"
+     }
+    },
+    {
+     "start_date": "2027-06-02",
+     "end_date": "2027-06-02",
+     "kind": "holiday",
+     "label": "Festa della Repubblica",
+     "names": {
+      "en": "Republic Day",
+      "it": "Festa della Repubblica"
+     }
+    }
+   ]
+  },
+  {
+   "id": "52eddaff-7203-5c7e-a8cf-78fc4f527fcc",
+   "country_code": "IT",
+   "subdivision_code": "IT-57",
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2026-27",
+   "status": "pending",
+   "source_url": "https://www.regione.marche.it/Regione-Utile/Istruzione-Formazione-e-Diritto-allo-studio/Le-scuole-nelle-Marche",
+   "first_day": "2026-09-14",
+   "last_day": "2027-06-05",
+   "notes": "Automatically extracted from regione.marche.it (OpenAI gpt-6-luna); 7 of 8 dates found in the document; 1 of 8 dates not found in the document.",
+   "periods": [
+    {
+     "start_date": "2026-12-23",
+     "end_date": "2027-01-06",
+     "kind": "break",
+     "label": "Vacanze natalizie",
+     "names": {
+      "en": "Christmas break",
+      "it": "Vacanze natalizie"
+     }
+    },
+    {
+     "start_date": "2027-03-25",
+     "end_date": "2027-03-30",
+     "kind": "break",
+     "label": "Vacanze pasquali",
+     "names": {
+      "en": "Easter break",
+      "it": "Vacanze pasquali"
+     }
+    },
+    {
+     "start_date": "2027-05-01",
+     "end_date": "2027-05-01",
+     "kind": "holiday",
+     "label": "Festa del Lavoro",
+     "names": {
+      "en": "Labour Day",
+      "it": "Festa del Lavoro"
+     }
+    },
+    {
+     "start_date": "2027-06-02",
+     "end_date": "2027-06-02",
+     "kind": "holiday",
+     "label": "Festa nazionale della Repubblica",
+     "names": {
+      "en": "Republic Day",
+      "it": "Festa nazionale della Repubblica"
+     }
+    }
+   ]
+  },
+  {
+   "id": "1a76e072-d1a3-5bad-9c3b-ae923b2e94e0",
+   "country_code": "IT",
+   "subdivision_code": "IT-65",
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2026-27",
+   "status": "pending",
+   "source_url": "https://bura.regione.abruzzo.it/sites/bura.regione.abruzzo.it/files/bollettini/2026-06-16/bollettino-ordinario-numero-24-del-17-06-2026.pdf",
+   "first_day": "2026-09-16",
+   "last_day": "2027-06-09",
+   "notes": "Automatically extracted from bura.regione.abruzzo.it (OpenAI gpt-6-luna); 10 of 11 dates found in the document; 1 of 11 dates not found in the document.",
+   "periods": [
+    {
+     "start_date": "2026-12-07",
+     "end_date": "2026-12-07",
+     "kind": "holiday",
+     "label": "sospensione attività didattica",
+     "names": {
+      "en": "School day off",
+      "it": "sospensione attività didattica"
+     }
+    },
+    {
+     "start_date": "2026-12-08",
+     "end_date": "2026-12-08",
+     "kind": "holiday",
+     "label": "Immacolata Concezione",
+     "names": {
+      "en": "Immaculate Conception",
+      "it": "Immacolata Concezione"
+     }
+    },
+    {
+     "start_date": "2026-12-23",
+     "end_date": "2027-01-05",
+     "kind": "break",
+     "label": "vacanze natalizie",
+     "names": {
+      "en": "Christmas break",
+      "it": "vacanze natalizie"
+     }
+    },
+    {
+     "start_date": "2027-01-06",
+     "end_date": "2027-01-06",
+     "kind": "holiday",
+     "label": "Epifania",
+     "names": {
+      "en": "Epiphany",
+      "it": "Epifania"
+     }
+    },
+    {
+     "start_date": "2027-03-25",
+     "end_date": "2027-03-30",
+     "kind": "break",
+     "label": "vacanze pasquali",
+     "names": {
+      "en": "Easter break",
+      "it": "vacanze pasquali"
+     }
+    },
+    {
+     "start_date": "2027-05-01",
+     "end_date": "2027-05-01",
+     "kind": "holiday",
+     "label": "Festa dei Lavoratori",
+     "names": {
+      "en": "Labour Day",
+      "it": "Festa dei Lavoratori"
+     }
+    },
+    {
+     "start_date": "2027-06-02",
+     "end_date": "2027-06-02",
+     "kind": "holiday",
+     "label": "Festa della Repubblica",
+     "names": {
+      "en": "Republic Day",
+      "it": "Festa della Repubblica"
+     }
+    }
+   ]
+  },
+  {
+   "id": "77ebbb68-db88-58f9-b6d6-ba1abd3fd0b1",
+   "country_code": "IT",
+   "subdivision_code": "IT-21",
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2026-27",
+   "status": "pending",
+   "source_url": "https://www.regione.piemonte.it/web/temi/istruzione-formazione-lavoro/istruzione/calendario-rete-scolastica/calendario-scolastico",
+   "first_day": "2026-09-14",
+   "last_day": "2027-06-10",
+   "notes": "Automatically extracted from regione.piemonte.it (OpenAI gpt-6-luna); 10 of 12 dates found in the document; 2 of 12 dates not found in the document.",
+   "periods": [
+    {
+     "start_date": "2026-12-07",
+     "end_date": "2026-12-08",
+     "kind": "break",
+     "label": "ponte dell’Immacolata",
+     "names": {
+      "en": "Immaculate Conception bridge",
+      "it": "ponte dell’Immacolata"
+     }
+    },
+    {
+     "start_date": "2026-12-23",
+     "end_date": "2027-01-06",
+     "kind": "break",
+     "label": "vacanze di Natale",
+     "names": {
+      "en": "Christmas break",
+      "it": "vacanze di Natale"
+     }
+    },
+    {
+     "start_date": "2027-02-06",
+     "end_date": "2027-02-10",
+     "kind": "break",
+     "label": "vacanze di Carnevale",
+     "names": {
+      "en": "Carnival break",
+      "it": "vacanze di Carnevale"
+     }
+    },
+    {
+     "start_date": "2027-03-25",
+     "end_date": "2027-03-30",
+     "kind": "break",
+     "label": "vacanze di Pasqua",
+     "names": {
+      "en": "Easter break",
+      "it": "vacanze di Pasqua"
+     }
+    },
+    {
+     "start_date": "2027-05-01",
+     "end_date": "2027-05-01",
+     "kind": "holiday",
+     "label": "Festa del Lavoro",
+     "names": {
+      "en": "Labour Day",
+      "it": "Festa del Lavoro"
+     }
+    },
+    {
+     "start_date": "2027-06-02",
+     "end_date": "2027-06-02",
+     "kind": "holiday",
+     "label": "Festa della Repubblica",
+     "names": {
+      "en": "Republic Day",
+      "it": "Festa della Repubblica"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b5234d1a-42d9-5e56-b332-41b99fac4ae9",
+   "country_code": "IT",
+   "subdivision_code": "IT-TN",
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2026-27",
+   "status": "pending",
+   "source_url": "https://www.ufficiostampa.provincia.tn.it/Comunicati/Il-calendario-scolastico-2026-20272",
+   "first_day": "2026-09-10",
+   "last_day": "2027-06-08",
+   "notes": "Automatically extracted from ufficiostampa.provincia.tn.it (OpenAI gpt-6-luna); 13 of 14 dates found in the document; 1 of 14 dates not found in the document.",
+   "periods": [
+    {
+     "start_date": "2026-11-02",
+     "end_date": "2026-11-02",
+     "kind": "holiday",
+     "label": "Ponte di Ognissanti",
+     "names": {
+      "en": "All Saints' bridge day",
+      "it": "Ponte di Ognissanti"
+     }
+    },
+    {
+     "start_date": "2026-12-07",
+     "end_date": "2026-12-08",
+     "kind": "holiday",
+     "label": "Festa dell’Immacolata",
+     "names": {
+      "en": "Immaculate Conception holiday",
+      "it": "Festa dell’Immacolata"
+     }
+    },
+    {
+     "start_date": "2026-12-23",
+     "end_date": "2027-01-06",
+     "kind": "break",
+     "label": "Vacanze di Natale",
+     "names": {
+      "en": "Christmas break",
+      "it": "Vacanze di Natale"
+     }
+    },
+    {
+     "start_date": "2027-02-08",
+     "end_date": "2027-02-09",
+     "kind": "break",
+     "label": "Vacanze di Carnevale",
+     "names": {
+      "en": "Carnival break",
+      "it": "Vacanze di Carnevale"
+     }
+    },
+    {
+     "start_date": "2027-03-25",
+     "end_date": "2027-03-31",
+     "kind": "break",
+     "label": "Vacanze di Pasqua",
+     "names": {
+      "en": "Easter break",
+      "it": "Vacanze di Pasqua"
+     }
+    },
+    {
+     "start_date": "2027-04-29",
+     "end_date": "2027-05-01",
+     "kind": "holiday",
+     "label": "Festa dei lavoratori",
+     "names": {
+      "en": "Labour Day holiday",
+      "it": "Festa dei lavoratori"
+     }
+    },
+    {
+     "start_date": "2027-06-02",
+     "end_date": "2027-06-02",
+     "kind": "holiday",
+     "label": "Festa della Repubblica",
+     "names": {
+      "en": "Republic Day",
+      "it": "Festa della Repubblica"
+     }
+    }
+   ]
+  },
+  {
+   "id": "1a1609a5-a29b-5d5d-92b2-d435197e37c0",
+   "country_code": "HU",
+   "subdivision_code": null,
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2026-27",
+   "status": "pending",
+   "source_url": "https://njt.jog.gov.hu/jogszabaly/2026-1-20-9M",
+   "first_day": "2026-09-01",
+   "last_day": "2027-06-18",
+   "notes": "Automatically extracted from njt.jog.gov.hu (OpenAI gpt-6-luna); 2 of 8 dates found in the document; 6 of 8 dates not found in the document.",
+   "periods": [
+    {
+     "start_date": "2026-10-23",
+     "end_date": "2026-11-01",
+     "kind": "break",
+     "label": "Őszi szünet",
+     "names": {
+      "en": "Autumn break",
+      "hu": "Őszi szünet"
+     }
+    },
+    {
+     "start_date": "2026-12-19",
+     "end_date": "2027-01-03",
+     "kind": "break",
+     "label": "Téli szünet",
+     "names": {
+      "en": "Winter break",
+      "hu": "Téli szünet"
+     }
+    },
+    {
+     "start_date": "2027-03-25",
+     "end_date": "2027-04-04",
+     "kind": "break",
+     "label": "Tavaszi szünet",
+     "names": {
+      "en": "Spring break",
+      "hu": "Tavaszi szünet"
+     }
+    }
+   ]
+  },
+  {
+   "id": "49394cc2-f281-5572-af5c-ddca5ca504b3",
+   "country_code": "MC",
+   "subdivision_code": null,
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2027-28",
+   "status": "pending",
+   "source_url": "https://journaldemonaco.gouv.mc/en/Journaux/2026/Journal-8825/Arrete-Ministeriel-n-2026-610-du-5-novembre-2026-portant-fixation-du-calendrier-des-vacances-scolaires-pour-l-annee-2027-2028",
+   "first_day": "2027-09-06",
+   "last_day": "2028-06-30",
+   "notes": "Automatically extracted from journaldemonaco.gouv.mc (OpenAI gpt-6-luna); 11 of 21 dates found in the document; 10 of 21 dates not found in the document.",
+   "periods": [
+    {
+     "start_date": "2027-10-28",
+     "end_date": "2027-11-07",
+     "kind": "break",
+     "label": "Vacances de la Toussaint",
+     "names": {
+      "en": "Autumn break",
+      "fr": "Vacances de la Toussaint"
+     }
+    },
+    {
+     "start_date": "2027-11-19",
+     "end_date": "2027-11-19",
+     "kind": "holiday",
+     "label": "Fête du Prince",
+     "names": {
+      "en": "Prince's Day",
+      "fr": "Fête du Prince"
+     }
+    },
+    {
+     "start_date": "2027-12-08",
+     "end_date": "2027-12-08",
+     "kind": "holiday",
+     "label": "Immaculée Conception",
+     "names": {
+      "en": "Immaculate Conception",
+      "fr": "Immaculée Conception"
+     }
+    },
+    {
+     "start_date": "2027-12-18",
+     "end_date": "2028-01-02",
+     "kind": "break",
+     "label": "Vacances de Noël",
+     "names": {
+      "en": "Christmas break",
+      "fr": "Vacances de Noël"
+     }
+    },
+    {
+     "start_date": "2028-01-27",
+     "end_date": "2028-01-27",
+     "kind": "holiday",
+     "label": "Sainte Dévote",
+     "names": {
+      "en": "Saint Devota's Day",
+      "fr": "Sainte Dévote"
+     }
+    },
+    {
+     "start_date": "2028-02-05",
+     "end_date": "2028-02-20",
+     "kind": "break",
+     "label": "Vacances d’Hiver",
+     "names": {
+      "en": "Winter break",
+      "fr": "Vacances d’Hiver"
+     }
+    },
+    {
+     "start_date": "2028-04-08",
+     "end_date": "2028-04-23",
+     "kind": "break",
+     "label": "Vacances de Printemps et Lundi de Pâques",
+     "names": {
+      "en": "Spring break and Easter Monday",
+      "fr": "Vacances de Printemps et Lundi de Pâques"
+     }
+    },
+    {
+     "start_date": "2028-05-01",
+     "end_date": "2028-05-01",
+     "kind": "holiday",
+     "label": "Fête du travail",
+     "names": {
+      "en": "Labour Day",
+      "fr": "Fête du travail"
+     }
+    },
+    {
+     "start_date": "2028-05-12",
+     "end_date": "2028-05-12",
+     "kind": "holiday",
+     "label": "Grand Prix historique",
+     "names": {
+      "en": "Historic Grand Prix",
+      "fr": "Grand Prix historique"
+     }
+    },
+    {
+     "start_date": "2028-05-25",
+     "end_date": "2028-05-25",
+     "kind": "holiday",
+     "label": "Ascension",
+     "names": {
+      "en": "Ascension Day",
+      "fr": "Ascension"
+     }
+    },
+    {
+     "start_date": "2028-05-31",
+     "end_date": "2028-06-05",
+     "kind": "break",
+     "label": "Grand Prix et Pentecôte",
+     "names": {
+      "en": "Grand Prix and Pentecost break",
+      "fr": "Grand Prix et Pentecôte"
+     }
+    },
+    {
+     "start_date": "2028-06-15",
+     "end_date": "2028-06-15",
+     "kind": "holiday",
+     "label": "Fête-Dieu",
+     "names": {
+      "en": "Corpus Christi",
+      "fr": "Fête-Dieu"
+     }
+    },
+    {
+     "start_date": "2028-07-01",
+     "end_date": "2028-09-10",
+     "kind": "break",
+     "label": "Vacances d’Été",
+     "names": {
+      "en": "Summer break",
+      "fr": "Vacances d’Été"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a87f09f8-b6de-5b3c-a478-da47d1ccd9d9",
+   "country_code": "SI",
+   "subdivision_code": null,
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2026-27",
+   "status": "pending",
+   "source_url": "https://www.gov.si/assets/ministrstva/MVI/Dokumenti/Osnovna-sola/Solski-koledar/2026_2027/Podrobnejsa-navodila-o-solskem-koledarju-za-OS-za-sol-leto-2026-2027.pdf",
+   "first_day": "2026-09-01",
+   "last_day": null,
+   "notes": "Automatically extracted from gov.si (OpenAI gpt-6-luna); 26 of 26 dates found in the document; differs from a second page (gov.si).",
+   "periods": [
+    {
+     "start_date": "2026-10-26",
+     "end_date": "2026-10-30",
+     "kind": "break",
+     "label": "Jesenske počitnice",
+     "names": {
+      "en": "Autumn break",
+      "sl": "Jesenske počitnice"
+     }
+    },
+    {
+     "start_date": "2026-10-31",
+     "end_date": "2026-10-31",
+     "kind": "holiday",
+     "label": "Dan reformacije",
+     "names": {
+      "en": "Reformation Day",
+      "sl": "Dan reformacije"
+     }
+    },
+    {
+     "start_date": "2026-11-01",
+     "end_date": "2026-11-01",
+     "kind": "holiday",
+     "label": "Dan spomina na mrtve",
+     "names": {
+      "en": "Remembrance Day",
+      "sl": "Dan spomina na mrtve"
+     }
+    },
+    {
+     "start_date": "2026-12-25",
+     "end_date": "2026-12-25",
+     "kind": "holiday",
+     "label": "Božič",
+     "names": {
+      "en": "Christmas Day",
+      "sl": "Božič"
+     }
+    },
+    {
+     "start_date": "2026-12-25",
+     "end_date": "2027-01-02",
+     "kind": "break",
+     "label": "Novoletne počitnice",
+     "names": {
+      "en": "Christmas and New Year break",
+      "sl": "Novoletne počitnice"
+     }
+    },
+    {
+     "start_date": "2026-12-26",
+     "end_date": "2026-12-26",
+     "kind": "holiday",
+     "label": "Dan samostojnosti in enotnosti",
+     "names": {
+      "en": "Independence and Unity Day",
+      "sl": "Dan samostojnosti in enotnosti"
+     }
+    },
+    {
+     "start_date": "2027-01-01",
+     "end_date": "2027-01-02",
+     "kind": "holiday",
+     "label": "Novo leto",
+     "names": {
+      "en": "New Year",
+      "sl": "Novo leto"
+     }
+    },
+    {
+     "start_date": "2027-02-08",
+     "end_date": "2027-02-08",
+     "kind": "holiday",
+     "label": "Prešernov dan, slovenski kulturni praznik",
+     "names": {
+      "en": "Prešeren Day",
+      "sl": "Prešernov dan, slovenski kulturni praznik"
+     }
+    },
+    {
+     "start_date": "2027-02-15",
+     "end_date": "2027-02-19",
+     "kind": "break",
+     "label": "Zimske počitnice – Koroška, Podravska, Pomurska, Savinjska, Posavska in del Jugovzhodne Slovenije",
+     "names": {
+      "en": "Winter break",
+      "sl": "Zimske počitnice – Koroška, Podravska, Pomurska, Savinjska, Posavska in del Jugovzhodne Slovenije"
+     }
+    },
+    {
+     "start_date": "2027-02-22",
+     "end_date": "2027-02-26",
+     "kind": "break",
+     "label": "Zimske počitnice – Gorenjska, Goriška, Notranjsko-kraška, Obalno-kraška, Osrednjeslovenska, Zasavska in del Jugovzhodne Slovenije",
+     "names": {
+      "en": "Winter break",
+      "sl": "Zimske počitnice – Gorenjska, Goriška, Notranjsko-kraška, Obalno-kraška, Osrednjeslovenska, Zasavska in del Jugovzhodne Slovenije"
+     }
+    },
+    {
+     "start_date": "2027-03-29",
+     "end_date": "2027-03-29",
+     "kind": "other",
+     "label": "Ponedeljek",
+     "names": {
+      "en": "Monday",
+      "sl": "Ponedeljek"
+     }
+    },
+    {
+     "start_date": "2027-04-26",
+     "end_date": "2027-04-26",
+     "kind": "other",
+     "label": "Pouka prost dan",
+     "names": {
+      "en": "Day off school",
+      "sl": "Pouka prost dan"
+     }
+    },
+    {
+     "start_date": "2027-04-27",
+     "end_date": "2027-04-27",
+     "kind": "holiday",
+     "label": "Dan upora proti okupatorju",
+     "names": {
+      "en": "Day of Uprising Against Occupation",
+      "sl": "Dan upora proti okupatorju"
+     }
+    },
+    {
+     "start_date": "2027-04-27",
+     "end_date": "2027-05-02",
+     "kind": "break",
+     "label": "Prvomajske počitnice",
+     "names": {
+      "en": "May Day break",
+      "sl": "Prvomajske počitnice"
+     }
+    },
+    {
+     "start_date": "2027-05-01",
+     "end_date": "2027-05-02",
+     "kind": "holiday",
+     "label": "Praznik dela",
+     "names": {
+      "en": "Labour Day",
+      "sl": "Praznik dela"
+     }
+    },
+    {
+     "start_date": "2027-06-25",
+     "end_date": "2027-06-25",
+     "kind": "holiday",
+     "label": "Dan državnosti",
+     "names": {
+      "en": "Statehood Day",
+      "sl": "Dan državnosti"
+     }
+    },
+    {
+     "start_date": "2027-06-28",
+     "end_date": "2027-08-31",
+     "kind": "break",
+     "label": "Poletne počitnice",
+     "names": {
+      "en": "Summer break",
+      "sl": "Poletne počitnice"
+     }
+    }
+   ]
+  },
+  {
+   "id": "2ddffa07-6f58-5e42-b5c6-7aa3610f1d58",
+   "country_code": "AD",
+   "subdivision_code": null,
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2027-28",
+   "status": "confirmed",
+   "source_url": "https://www.govern.ad/documents/1898932/3505774/Calendari_escolar_2027-2028.pdf/8029847e-45b8-3594-7e3a-e08804b48573",
+   "first_day": "2027-09-09",
+   "last_day": "2028-06-29",
+   "notes": "Automatically extracted from govern.ad (OpenAI gpt-6-luna); 11 of 11 dates found in the document; all dates found in the official document.",
+   "periods": [
+    {
+     "start_date": "2027-11-01",
+     "end_date": "2027-11-05",
+     "kind": "break",
+     "label": "Tots Sants",
+     "names": {
+      "en": "All Saints' break",
+      "ca": "Tots Sants"
+     }
+    },
+    {
+     "start_date": "2027-12-23",
+     "end_date": "2028-01-07",
+     "kind": "break",
+     "label": "Nadal",
+     "names": {
+      "en": "Christmas break",
+      "ca": "Nadal"
+     }
+    },
+    {
+     "start_date": "2028-02-28",
+     "end_date": "2028-03-03",
+     "kind": "break",
+     "label": "Carnaval",
+     "names": {
+      "en": "Carnival break",
+      "ca": "Carnaval"
+     }
+    },
+    {
+     "start_date": "2028-04-10",
+     "end_date": "2028-04-21",
+     "kind": "break",
+     "label": "Primavera",
+     "names": {
+      "en": "Spring break",
+      "ca": "Primavera"
+     }
+    },
+    {
+     "start_date": "2028-06-05",
+     "end_date": "2028-06-05",
+     "kind": "holiday",
+     "label": "Pentecosta",
+     "names": {
+      "en": "Pentecost",
+      "ca": "Pentecosta"
+     }
+    }
+   ]
+  },
+  {
+   "id": "55f730bd-47f7-5864-b12c-51430fea2d3f",
+   "country_code": "RS",
+   "subdivision_code": null,
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": "other",
+   "authority_ext": {},
+   "school_year": "2026-27",
+   "status": "pending",
+   "source_url": "https://prosveta.gov.rs/wp-content/uploads/2026/06/Kalendar-OS-2026-2027.-godina.pdf",
+   "first_day": "2026-09-01",
+   "last_day": "2027-06-11",
+   "notes": "Automatically extracted from prosveta.gov.rs (OpenAI gpt-6-luna); 1 of 17 dates found in the document; differs from a second page (prosveta.gov.rs).",
+   "periods": [
+    {
+     "start_date": "2026-09-21",
+     "end_date": "2026-09-21",
+     "kind": "holiday",
+     "label": "Јом Кипур",
+     "names": {
+      "en": "Yom Kippur",
+      "sr": "Јом Кипур"
+     }
+    },
+    {
+     "start_date": "2026-11-11",
+     "end_date": "2026-11-13",
+     "kind": "break",
+     "label": "Јесењи распуст",
+     "names": {
+      "en": "Autumn break",
+      "sr": "Јесењи распуст"
+     }
+    },
+    {
+     "start_date": "2026-12-25",
+     "end_date": "2026-12-25",
+     "kind": "holiday",
+     "label": "Божић",
+     "names": {
+      "en": "Christmas",
+      "sr": "Божић"
+     }
+    },
+    {
+     "start_date": "2026-12-31",
+     "end_date": "2027-01-15",
+     "kind": "break",
+     "label": "Зимски распуст",
+     "names": {
+      "en": "Winter break",
+      "sr": "Зимски распуст"
+     }
+    },
+    {
+     "start_date": "2027-01-27",
+     "end_date": "2027-01-27",
+     "kind": "holiday",
+     "label": "Свети Сава – Дан духовности",
+     "names": {
+      "en": "Saint Sava Day",
+      "sr": "Свети Сава – Дан духовности"
+     }
+    },
+    {
+     "start_date": "2027-02-15",
+     "end_date": "2027-02-19",
+     "kind": "break",
+     "label": "Сретењски распуст",
+     "names": {
+      "en": "Sretenje break",
+      "sr": "Сретењски распуст"
+     }
+    },
+    {
+     "start_date": "2027-03-09",
+     "end_date": "2027-03-09",
+     "kind": "holiday",
+     "label": "Рамазански бајрам",
+     "names": {
+      "en": "Eid al-Fitr",
+      "sr": "Рамазански бајрам"
+     }
+    },
+    {
+     "start_date": "2027-04-30",
+     "end_date": "2027-05-04",
+     "kind": "break",
+     "label": "Пролећни распуст",
+     "names": {
+      "en": "Spring break",
+      "sr": "Пролећни распуст"
+     }
+    },
+    {
+     "start_date": "2027-05-16",
+     "end_date": "2027-05-16",
+     "kind": "holiday",
+     "label": "Курбан-бајрам",
+     "names": {
+      "en": "Eid al-Adha",
+      "sr": "Курбан-бајрам"
+     }
+    },
+    {
+     "start_date": "2027-06-14",
+     "end_date": "2027-08-31",
+     "kind": "break",
+     "label": "Летњи распуст",
+     "names": {
+      "en": "Summer break",
+      "sr": "Летњи распуст"
+     }
+    }
+   ]
+  }
+ ]
+}
