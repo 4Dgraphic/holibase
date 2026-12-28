@@ -9,7 +9,7 @@ data report), reads the official page or PDF that publishes its holidays and has
 dates out. Nothing is written to the database here: the result is an editorial file that the workflow
 imports with scripts/import_editorial.py and commits, so every change is in the git history.
 
-Model: OpenAI if OPENAI_API_KEY is set (OPENAI_MODEL, default gpt-5-mini), otherwise Anthropic with
+Model: OpenAI if OPENAI_API_KEY is set (OPENAI_MODEL, default gpt-6-luna), otherwise Anthropic with
 ANTHROPIC_API_KEY (ANTHROPIC_MODEL). The model only reads; fetching and every check run here.
 
 Where the documents come from (data/research/sources.json)
@@ -373,7 +373,7 @@ class OpenAIModel:
     def __init__(self, key: str, model: str):
         self.key, self.model = key, model
         self.usage = Counter()
-        self._reasoning = model.startswith(("gpt-5", "o3", "o4"))
+        self._reasoning = model.startswith(("gpt-5", "gpt-6", "o3", "o4"))
 
     def _h(self):
         return {"Authorization": f"Bearer {self.key}"}
@@ -460,7 +460,7 @@ class AnthropicModel:
 
 def make_model():
     if os.environ.get("OPENAI_API_KEY"):
-        return OpenAIModel(os.environ["OPENAI_API_KEY"], os.environ.get("OPENAI_MODEL") or "gpt-5-mini")
+        return OpenAIModel(os.environ["OPENAI_API_KEY"], os.environ.get("OPENAI_MODEL") or "gpt-6-luna")
     if os.environ.get("ANTHROPIC_API_KEY"):
         return AnthropicModel(os.environ["ANTHROPIC_API_KEY"], os.environ.get("ANTHROPIC_MODEL") or "claude-haiku-5-5")
     return None
