@@ -221,7 +221,7 @@ language model copies the dates out of the document; the script then checks them
 
 The result is imported and committed as `data/editorial/auto-<date>.json` (revert the commit to undo it),
 and a summary is added to the open data report issue. Set the `OPENAI_API_KEY` secret (optional variable
-`OPENAI_MODEL`, default `gpt-5-mini`) or `ANTHROPIC_API_KEY` (`ANTHROPIC_MODEL`). Each run reads at most
+`OPENAI_MODEL`, default `gpt-6-luna`) or `ANTHROPIC_API_KEY` (`ANTHROPIC_MODEL`). Each run reads at most
 80 documents (a share per country) and does at most 25 web searches; `HORIZON` in the script (or `horizon` per
 country in sources.json) sets how many school years ahead a country is kept filled (2, or 4 for DE, AT, CH, NL, BE, LU); run it by hand from the Actions tab for one country, with a
 dry run first if you like.
