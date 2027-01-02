@@ -9,7 +9,8 @@ arrives by email and the open issue always shows the current state.
 Sections
   1. Market readiness for the markets that matter for CoParently and for every country with data:
      ready / next year missing / current year only / outdated / no data.
-  2. Regions whose next school year is missing (what to research or wait for), urgent from March on.
+  2. Regions whose next school year is missing (what to research or wait for), urgent from March on,
+     and regions that only have unverified calendars.
   3. Disagreements between sources for the current and next school year (e.g. OpenHolidays vs research).
   4. Unverified calendars waiting for a second source.
   5. Sources that have not delivered for a while.
@@ -83,6 +84,22 @@ def main() -> int:
                 continue
             scopes[cc].append(dict(scope=scope, label="nationwide" if scope == "-" else label, years=set(years), sources=set(sources)))
 
+        # Regions that only have unverified calendars (e.g. Graubünden) are not served by default. They do not count
+        # towards readiness, but are listed with the gaps so they do not drop out of the report.
+        cur.execute("""
+            select distinct c.country_code::text, coalesce(c.authority_id::text, c.subdivision_code, '-') as scope,
+                   coalesce(a.name, sd.name, c.subdivision_code, 'nationwide') as label, c.subdivision_code,
+                   c.authority_id is not null
+              from public.school_calendars c
+              left join public.education_authorities a on a.id = c.authority_id
+              left join public.subdivisions sd on sd.code = c.subdivision_code
+             where c.status = 'pending' and c.school_year = any(%s)""", ([cur_sy, next_sy, cur_cy, next_cy],))
+        confirmed = {(cc, scope) for cc, scope, *_ in rows_}
+        unverified = defaultdict(list)
+        for cc, scope, label, sub, is_auth in cur.fetchall():
+            if (cc, scope) not in confirmed and (is_auth or (cc, sub) not in split):
+                unverified[cc].append(label)
+
         # 1. market readiness
         rows, gaps = [], defaultdict(list)
         for cc in PRIORITY + sorted(set(scopes) - set(PRIORITY)):
@@ -126,10 +143,17 @@ def main() -> int:
         out += ["## 2. Next school year missing" + (" ⚠️ urgent: parents plan the summer now" if urgent else ""), ""]
         if not gaps:
             out.append("Nothing missing.")
-        for cc in sorted(gaps, key=lambda c: (c not in PRIORITY, PRIORITY.index(c) if c in PRIORITY else 0, c)):
-            labels = sorted(gaps[cc])
-            shown = ", ".join(labels[:25]) + (f" and {len(labels) - 25} more" if len(labels) > 25 else "")
-            out.append(f"- **{NAMES.get(cc, cc)}** ({len(labels)}): {shown}")
+
+        def add_regions(regions: dict[str, list[str]]) -> None:
+            for cc in sorted(regions, key=lambda c: (c not in PRIORITY, PRIORITY.index(c) if c in PRIORITY else 0, c)):
+                labels = sorted(regions[cc])
+                shown = ", ".join(labels[:25]) + (f" and {len(labels) - 25} more" if len(labels) > 25 else "")
+                out.append(f"- **{NAMES.get(cc, cc)}** ({len(labels)}): {shown}")
+
+        add_regions(gaps)
+        if unverified:
+            out += ["", "No confirmed calendar at all, only unverified ones (not counted in section 1):", ""]
+            add_regions(unverified)
         out.append("")
 
         # 3. disagreements between sources (any lower-ranked calendar vs the visible one)

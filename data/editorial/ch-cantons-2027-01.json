@@ -1,0 +1,474 @@
+{
+ "dataset": "ch-cantons-2027-01",
+ "retrieved": "2027-01-02",
+ "method": "Jura 2027-28 corrected to the government decree of 20 October 2026; canton-wide calendars for Obwalden from 2027-28, which were only filed by school area.",
+ "calendars": [
+  {
+   "id": "0b99bc4f-3e2f-5da6-a493-cfbdacf085e2",
+   "country_code": "CH",
+   "subdivision_code": "CH-JU",
+   "authority": null,
+   "authority_id": null,
+   "authority_kind": null,
+   "authority_ext": {},
+   "school_year": "2027-28",
+   "status": "confirmed",
+   "source_url": "https://rsju.jura.ch/Htdocs/Files/v/56d8f383e4b277d4f81d3dc3b87adf5e4161c9cb719e41578a633fbbb9d32fcd.pdf/JO_38_29.10.26_web.pdf",
+   "first_day": "2027-08-16",
+   "last_day": "2028-06-30",
+   "notes": "Government decree of 20 October 2026 (Journal officiel no. 38, 29 October 2026), which repeals the 2027-28 dates of the decree of 10 March 2026: Christmas and Easter breaks moved.",
+   "periods": [
+    {
+     "start_date": "2027-10-04",
+     "end_date": "2027-10-15",
+     "kind": "break",
+     "label": "Vacances d'automne",
+     "names": {
+      "en": "Autumn Break",
+      "fr": "Vacances d'automne"
+     }
+    },
+    {
+     "start_date": "2027-11-01",
+     "end_date": "2027-11-01",
+     "kind": "holiday",
+     "label": "Toussaint",
+     "names": {
+      "en": "All Saints' Day",
+      "fr": "Toussaint"
+     }
+    },
+    {
+     "start_date": "2027-12-23",
+     "end_date": "2028-01-07",
+     "kind": "break",
+     "label": "Vacances de Noël",
+     "names": {
+      "en": "Christmas Break",
+      "fr": "Vacances de Noël"
+     }
+    },
+    {
+     "start_date": "2028-02-21",
+     "end_date": "2028-02-25",
+     "kind": "break",
+     "label": "Relâches d'hiver",
+     "names": {
+      "en": "Winter Break",
+      "fr": "Relâches d'hiver"
+     }
+    },
+    {
+     "start_date": "2028-04-10",
+     "end_date": "2028-04-21",
+     "kind": "break",
+     "label": "Vacances de Pâques",
+     "names": {
+      "en": "Easter Break",
+      "fr": "Vacances de Pâques"
+     }
+    },
+    {
+     "start_date": "2028-05-01",
+     "end_date": "2028-05-01",
+     "kind": "holiday",
+     "label": "Fête du Travail",
+     "names": {
+      "en": "Labour Day",
+      "fr": "Fête du Travail"
+     }
+    },
+    {
+     "start_date": "2028-05-25",
+     "end_date": "2028-05-26",
+     "kind": "break",
+     "label": "Congé de l'Ascension",
+     "names": {
+      "en": "Ascension Break",
+      "fr": "Congé de l'Ascension"
+     }
+    },
+    {
+     "start_date": "2028-06-05",
+     "end_date": "2028-06-05",
+     "kind": "holiday",
+     "label": "Lundi de Pentecôte",
+     "names": {
+      "en": "Whit Monday",
+      "fr": "Lundi de Pentecôte"
+     }
+    },
+    {
+     "start_date": "2028-06-15",
+     "end_date": "2028-06-15",
+     "kind": "holiday",
+     "label": "Fête-Dieu",
+     "names": {
+      "en": "Corpus Christi",
+      "fr": "Fête-Dieu"
+     }
+    },
+    {
+     "start_date": "2028-06-23",
+     "end_date": "2028-06-23",
+     "kind": "holiday",
+     "label": "Fête de l'Indépendance",
+     "names": {
+      "en": "Independence Day",
+      "fr": "Fête de l'Indépendance"
+     }
+    },
+    {
+     "start_date": "2028-07-03",
+     "end_date": "2028-08-18",
+     "kind": "break",
+     "label": "Vacances d'été",
+     "names": {
+      "en": "Summer Break",
+      "fr": "Vacances d'été"
+     }
+    }
+   ]
+  },
+  {
+   "id": "59ae12b8-63e1-5447-9289-e6ec36c65fe6",
+   "country_code": "CH",
+   "subdivision_code": "CH-OW",
+   "authority": null,
+   "authority_id": null,
+   "school_year": "2027-28",
+   "status": "confirmed",
+   "source_url": "https://www.ow.ch/_docn/447910/Schulferienplan_prov__2028-2034.pdf",
+   "first_day": "2027-08-16",
+   "last_day": null,
+   "notes": "Canton-wide calendar: the official plan for all schools except Engelberg, which has a calendar of its own. The canton calls the plan provisional.",
+   "periods": [
+    {
+     "start_date": "2027-09-25",
+     "end_date": "2027-10-10",
+     "kind": "break",
+     "label": "Herbstferien",
+     "names": {
+      "en": "Autumn Break",
+      "de": "Herbstferien"
+     }
+    },
+    {
+     "start_date": "2027-12-24",
+     "end_date": "2028-01-06",
+     "kind": "break",
+     "label": "Weihnachtsferien",
+     "names": {
+      "en": "Christmas Break",
+      "de": "Weihnachtsferien"
+     }
+    },
+    {
+     "start_date": "2028-02-19",
+     "end_date": "2028-03-05",
+     "kind": "break",
+     "label": "Fasnachtsferien",
+     "names": {
+      "en": "Carnival Break",
+      "de": "Fasnachtsferien"
+     }
+    },
+    {
+     "start_date": "2028-04-14",
+     "end_date": "2028-04-30",
+     "kind": "break",
+     "label": "Osterferien",
+     "names": {
+      "en": "Easter Break",
+      "de": "Osterferien"
+     }
+    },
+    {
+     "start_date": "2028-05-26",
+     "end_date": "2028-05-26",
+     "kind": "other",
+     "label": "Brückentag nach Auffahrt",
+     "names": {
+      "en": "Day off after Ascension",
+      "de": "Brückentag nach Auffahrt"
+     }
+    },
+    {
+     "start_date": "2028-06-16",
+     "end_date": "2028-06-16",
+     "kind": "other",
+     "label": "Brückentag nach Fronleichnam",
+     "names": {
+      "en": "Day off after Corpus Christi",
+      "de": "Brückentag nach Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2028-07-08",
+     "end_date": "2028-08-20",
+     "kind": "break",
+     "label": "Sommerferien",
+     "names": {
+      "en": "Summer Break",
+      "de": "Sommerferien"
+     }
+    }
+   ]
+  },
+  {
+   "id": "239c601f-ac9f-52e8-8453-0607e78f2b88",
+   "country_code": "CH",
+   "subdivision_code": "CH-OW",
+   "authority": null,
+   "authority_id": null,
+   "school_year": "2028-29",
+   "status": "confirmed",
+   "source_url": "https://www.ow.ch/_docn/447910/Schulferienplan_prov__2028-2034.pdf",
+   "first_day": "2028-08-21",
+   "last_day": null,
+   "notes": "Canton-wide calendar: the official plan for all schools except Engelberg, which has a calendar of its own. The canton calls the plan provisional.",
+   "periods": [
+    {
+     "start_date": "2028-09-30",
+     "end_date": "2028-10-15",
+     "kind": "break",
+     "label": "Herbstferien",
+     "names": {
+      "en": "Autumn Break",
+      "de": "Herbstferien"
+     }
+    },
+    {
+     "start_date": "2028-12-23",
+     "end_date": "2029-01-07",
+     "kind": "break",
+     "label": "Weihnachtsferien",
+     "names": {
+      "en": "Christmas Break",
+      "de": "Weihnachtsferien"
+     }
+    },
+    {
+     "start_date": "2029-02-03",
+     "end_date": "2029-02-18",
+     "kind": "break",
+     "label": "Fasnachtsferien",
+     "names": {
+      "en": "Carnival Break",
+      "de": "Fasnachtsferien"
+     }
+    },
+    {
+     "start_date": "2029-03-30",
+     "end_date": "2029-04-15",
+     "kind": "break",
+     "label": "Osterferien",
+     "names": {
+      "en": "Easter Break",
+      "de": "Osterferien"
+     }
+    },
+    {
+     "start_date": "2029-05-11",
+     "end_date": "2029-05-11",
+     "kind": "other",
+     "label": "Brückentag nach Auffahrt",
+     "names": {
+      "en": "Day off after Ascension",
+      "de": "Brückentag nach Auffahrt"
+     }
+    },
+    {
+     "start_date": "2029-06-01",
+     "end_date": "2029-06-01",
+     "kind": "other",
+     "label": "Brückentag nach Fronleichnam",
+     "names": {
+      "en": "Day off after Corpus Christi",
+      "de": "Brückentag nach Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2029-07-07",
+     "end_date": "2029-08-19",
+     "kind": "break",
+     "label": "Sommerferien",
+     "names": {
+      "en": "Summer Break",
+      "de": "Sommerferien"
+     }
+    }
+   ]
+  },
+  {
+   "id": "5bac5722-81c8-57b8-91fd-7d268d976d69",
+   "country_code": "CH",
+   "subdivision_code": "CH-OW",
+   "authority": null,
+   "authority_id": null,
+   "school_year": "2029-30",
+   "status": "confirmed",
+   "source_url": "https://www.ow.ch/_docn/447910/Schulferienplan_prov__2028-2034.pdf",
+   "first_day": "2029-08-20",
+   "last_day": null,
+   "notes": "Canton-wide calendar: the official plan for all schools except Engelberg, which has a calendar of its own. The canton calls the plan provisional.",
+   "periods": [
+    {
+     "start_date": "2029-09-29",
+     "end_date": "2029-10-14",
+     "kind": "break",
+     "label": "Herbstferien",
+     "names": {
+      "en": "Autumn Break",
+      "de": "Herbstferien"
+     }
+    },
+    {
+     "start_date": "2029-12-22",
+     "end_date": "2030-01-06",
+     "kind": "break",
+     "label": "Weihnachtsferien",
+     "names": {
+      "en": "Christmas Break",
+      "de": "Weihnachtsferien"
+     }
+    },
+    {
+     "start_date": "2030-02-23",
+     "end_date": "2030-03-10",
+     "kind": "break",
+     "label": "Fasnachtsferien",
+     "names": {
+      "en": "Carnival Break",
+      "de": "Fasnachtsferien"
+     }
+    },
+    {
+     "start_date": "2030-04-19",
+     "end_date": "2030-05-05",
+     "kind": "break",
+     "label": "Osterferien",
+     "names": {
+      "en": "Easter Break",
+      "de": "Osterferien"
+     }
+    },
+    {
+     "start_date": "2030-05-31",
+     "end_date": "2030-05-31",
+     "kind": "other",
+     "label": "Brückentag nach Auffahrt",
+     "names": {
+      "en": "Day off after Ascension",
+      "de": "Brückentag nach Auffahrt"
+     }
+    },
+    {
+     "start_date": "2030-06-21",
+     "end_date": "2030-06-21",
+     "kind": "other",
+     "label": "Brückentag nach Fronleichnam",
+     "names": {
+      "en": "Day off after Corpus Christi",
+      "de": "Brückentag nach Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2030-07-06",
+     "end_date": "2030-08-18",
+     "kind": "break",
+     "label": "Sommerferien",
+     "names": {
+      "en": "Summer Break",
+      "de": "Sommerferien"
+     }
+    }
+   ]
+  },
+  {
+   "id": "79eca2f8-6169-5060-a2c9-d881299d5eb0",
+   "country_code": "CH",
+   "subdivision_code": "CH-OW",
+   "authority": null,
+   "authority_id": null,
+   "school_year": "2030-31",
+   "status": "confirmed",
+   "source_url": "https://www.ow.ch/_docn/447910/Schulferienplan_prov__2028-2034.pdf",
+   "first_day": "2030-08-19",
+   "last_day": null,
+   "notes": "Canton-wide calendar: the official plan for all schools except Engelberg, which has a calendar of its own. The canton calls the plan provisional.",
+   "periods": [
+    {
+     "start_date": "2030-09-28",
+     "end_date": "2030-10-13",
+     "kind": "break",
+     "label": "Herbstferien",
+     "names": {
+      "en": "Autumn Break",
+      "de": "Herbstferien"
+     }
+    },
+    {
+     "start_date": "2030-12-21",
+     "end_date": "2031-01-05",
+     "kind": "break",
+     "label": "Weihnachtsferien",
+     "names": {
+      "en": "Christmas Break",
+      "de": "Weihnachtsferien"
+     }
+    },
+    {
+     "start_date": "2031-02-15",
+     "end_date": "2031-03-02",
+     "kind": "break",
+     "label": "Fasnachtsferien",
+     "names": {
+      "en": "Carnival Break",
+      "de": "Fasnachtsferien"
+     }
+    },
+    {
+     "start_date": "2031-04-11",
+     "end_date": "2031-04-27",
+     "kind": "break",
+     "label": "Osterferien",
+     "names": {
+      "en": "Easter Break",
+      "de": "Osterferien"
+     }
+    },
+    {
+     "start_date": "2031-05-23",
+     "end_date": "2031-05-23",
+     "kind": "other",
+     "label": "Brückentag nach Auffahrt",
+     "names": {
+      "en": "Day off after Ascension",
+      "de": "Brückentag nach Auffahrt"
+     }
+    },
+    {
+     "start_date": "2031-06-13",
+     "end_date": "2031-06-13",
+     "kind": "other",
+     "label": "Brückentag nach Fronleichnam",
+     "names": {
+      "en": "Day off after Corpus Christi",
+      "de": "Brückentag nach Fronleichnam"
+     }
+    },
+    {
+     "start_date": "2031-07-05",
+     "end_date": "2031-08-17",
+     "kind": "break",
+     "label": "Sommerferien",
+     "names": {
+      "en": "Summer Break",
+      "de": "Sommerferien"
+     }
+    }
+   ]
+  }
+ ]
+}
