@@ -196,6 +196,12 @@ read-only) by `web/generate.py`:
 DATABASE_URL=postgresql://... python web/build.py --fetch    # snapshot + all pages
 ```
 
+Bridge day pages (`web/bridge.py`, texts in `web/bridge_i18n.py`) show how many days off a few days of leave bring, for
+every German state (`/de/brueckentage/...`) and Swiss canton (also `/fr/ponts/...` and `/it/ponti/...`). Everything is
+computed from the public holidays in the snapshot and moves on by itself: dates that can no longer be planned drop out, and
+from October the next year is the main one. Holidays that apply only in parts of a state or canton are listed but not
+counted (`LOCAL` in `bridge.py`, checked against the list of the Swiss Federal Office of Justice).
+
 `.github/workflows/deploy-web.yml` builds and deploys on every push to `web/` and every morning, so the
 generated pages stay current (secrets: the Cloudflare ones as for the API, plus `DATABASE_URL`).
 
