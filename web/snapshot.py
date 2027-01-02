@@ -86,6 +86,23 @@ select coalesce(json_agg(x order by x->>'cc'), '[]'::json) from (
 ) q
 """
 
+# Public holidays of every state (DE) and canton (CH) for the bridge day pages (bridge.py): this year and next,
+# plus the January after, so that the turn of the year is complete. "optional" are the Swiss days that are not
+# legal holidays but treated like one (Easter Monday in Zug).
+BRIDGE_LANGS = {"DE": ["de"], "CH": ["de", "fr", "it"]}
+BRIDGE_SQL = """
+select coalesce(json_agg(x order by x->>'sub'), '[]'::json) from (
+  select json_build_object(
+    'cc', s.country_code::text, 'sub', s.code, 'sub_name', s.name,
+    'holidays', (select json_object_agg(l, (select coalesce(json_agg(p order by p.date), '[]'::json)
+                    from public.get_public_holidays(s.country_code::text, %(y0)s, %(bridge_to)s, s.code, l, array['public', 'optional']) p))
+                   from unnest({bridge_langs}) l)
+  ) as x
+  from public.subdivisions s
+  where s.country_code = any(%(bridge_ccs)s) and s.code ~ '^[A-Z]{{2}}-[A-Z]{{2}}$'
+) q
+"""
+
 
 def fetch(dsn: str, countries: list[str] | None = None) -> dict:
     import psycopg
@@ -98,6 +115,8 @@ def fetch(dsn: str, countries: list[str] | None = None) -> dict:
         "year_ahead": today + dt.timedelta(days=365),
         "y0": dt.date(today.year, 1, 1),
         "y1": dt.date(today.year + 1, 12, 31),
+        "bridge_to": dt.date(today.year + 2, 1, 31),
+        "bridge_ccs": [cc for cc in BRIDGE_LANGS if not countries or cc in countries],
     }
     f_scopes = "and c.country_code = any(%(cc)s)" if countries else ""
     f_public = "where c.code = any(%(cc)s)" if countries else ""
@@ -121,10 +140,12 @@ def fetch(dsn: str, countries: list[str] | None = None) -> dict:
             scopes.sort(key=lambda x: (x["cc"], x["sub"] is None, x["sub"] or "", x["auth_name"] is None, x["auth_name"] or ""))  # as before: nulls last
             cur.execute(PUBLIC_SQL.format(filter=f_public, public_langs=lang_case('c.code::text', PUBLIC_LANGS)), params)
             public = cur.fetchone()[0]
+            cur.execute(BRIDGE_SQL.format(bridge_langs=lang_case('s.country_code::text', BRIDGE_LANGS)), params)
+            bridge = cur.fetchone()[0]
             cur.execute("select public.get_coverage()")
             coverage = cur.fetchone()[0]
     return {"generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-            "today": today.isoformat(), "scopes": scopes, "public": public, "coverage": coverage}
+            "today": today.isoformat(), "scopes": scopes, "public": public, "bridge": bridge, "coverage": coverage}
 
 
 def main() -> None:

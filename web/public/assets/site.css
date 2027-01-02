@@ -407,3 +407,26 @@ textarea.input.plain { height: auto; padding: var(--space-3) var(--space-4); res
   font: 500 14px/20px var(--font-text); }
 .lang-hint a { color: var(--ink-inverse); font-weight: 600; white-space: nowrap; }
 .lang-hint button { background: none; border: 0; color: var(--ink-inverse); font-size: 20px; line-height: 1; cursor: pointer; padding: 4px 10px; }
+
+/* ---------- bridge day pages */
+.month .day.leave { background: var(--coral); color: var(--on-coral); }
+.plan-card { margin-top: var(--space-8); }
+.budgets { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-4) 0 var(--space-6); }
+.budgets .chip[aria-pressed="true"] { background: var(--mint); color: var(--on-mint); }
+.plan-sum { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--space-3); margin: 0 0 var(--space-4); }
+.plan-sum .numeral { color: var(--mint-ink); }
+.plan-sum .muted { flex-basis: 100%; margin-top: var(--space-2); }
+.plan-card .agenda li { grid-template-columns: 190px 1fr auto; }
+@media (max-width: 760px) { .plan-card .agenda li { grid-template-columns: 1fr; gap: var(--space-2); } .plan-card .agenda .pill { justify-self: start; } }
+.year-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-6) var(--space-6); margin-top: var(--space-4); }
+.year-grid h3 { margin: 0 0 var(--space-2); font: 600 16px/1.3 var(--font-display); }
+.year-grid .month { gap: 3px; }
+.year-grid .month .day { font-size: 11px; }
+@media (max-width: 900px) { .year-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .year-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); } .year-grid .month .day { font-size: 10px; } }
+.app-card { margin-top: var(--space-6); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-6); }
+.app-card > div:first-child { flex: 1 1 380px; }
+.app-card p { margin: var(--space-2) 0 var(--space-3); }
+.app-card ul { margin: 0; padding-left: 20px; }
+.app-get { display: grid; gap: var(--space-2); justify-items: center; }
+@media (max-width: 760px) { .app-get { width: 100%; justify-items: stretch; text-align: center; } }

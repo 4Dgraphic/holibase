@@ -371,7 +371,7 @@ def scope_page(s: Scope, siblings: list[Scope], today: dt.date, lang: str, publi
 <h2>{esc(L.t('public_next12', region=region_label))}</h2>
 <div class="table-scroll"><table class="data"><thead><tr><th scope="col">{esc(L.t('th_date'))}</th><th scope="col">{esc(L.t('th_public'))}</th></tr></thead>
 <tbody>{holiday_rows(L, pub, today, False)}</tbody></table></div>
-<p class="body-s"><a href="{public_country_url(pub_lang, s.cc)}">{esc(L.t('all_public', in_country=L.in_country(s.cc)))}</a></p>
+<p class="body-s"><a href="{public_country_url(pub_lang, s.cc)}">{esc(L.t('all_public', in_country=L.in_country(s.cc)))}</a><!--bridge:{s.sub}--></p>
 </section>""" if pub else ""
 
     faq.append((L.t("q_feed", name=name), L.t("a_feed", url=API + s.feed_path(lang))))
@@ -548,7 +548,7 @@ def public_country_page(c: dict, school_urls: dict, today: dt.date, lang: str) -
 <!--langs-->
 <div class="card subscribe-card"><h2 class="h3">{esc(L.t('add_title'))}</h2>
 <div class="subscribe" style="margin-top: 12px">{subscribe_html(L, L.t('feed_public', country=L.country(cc)), f"/v1/public-holidays/{cc}.ics?lang={lang}", L.t('feed_public', country=L.country(cc)))}</div>
-<p class="body-s" style="margin: 16px 0 0"><a href="/calendar/?country={cc}">{esc(L.t('open_app'))}</a>{school_link}</p></div>
+<p class="body-s" style="margin: 16px 0 0"><a href="/calendar/?country={cc}">{esc(L.t('open_app'))}</a>{school_link}<!--bridge:{cc}--></p></div>
 {''.join(sections)}
 {faq_section}
 <section class="gen-section"><h2>{esc(L.t('source'))}</h2>
@@ -605,7 +605,7 @@ def home_page(lang: str, by_cc: dict[str, list[Scope]], public_ccs: list[str], t
         if cc in public_ccs:
             links.append((public_country_url(lang, cc), L.t("home_public_link", in_country=L.in_country(cc))))
         more = ('<p class="body-s" style="margin: 16px 0 0">'
-                + " · ".join(f'<a class="link-arrow" href="{u}">{esc(t)}</a>' for u, t in links) + "</p>") if links else ""
+                + " · ".join(f'<a class="link-arrow" href="{u}">{esc(t)}</a>' for u, t in links) + f"<!--bridge:{cc}--></p>") if links else ""
         cards.append(f"""<article class="card card-lg home-country">
 <h3 class="h2"><a href="{school_country_url(lang, cc)}">{esc(L.t('title_scope', name=L.country(cc), years='').strip()) if national else esc(L.country(cc))}</a></h3>
 {f'<div class="chips" style="margin-top: 16px">{chips}</div>' if chips else ''}
@@ -687,6 +687,11 @@ def link_languages(pages: list[dict]) -> None:
         p["body"] = p["body"].replace("<!--langs-->", switch)
 
 
+def bridge_link(link: tuple[str, str] | None) -> str:
+    """Link to the bridge day page of the same region, where there is one (bridge.py)."""
+    return f' · <a href="{link[0]}">{esc(link[1])}</a>' if link else ""
+
+
 # ---------------------------------------------------------------- entry point
 
 def generate(snapshot: dict) -> tuple[list[dict], dict]:
@@ -738,6 +743,14 @@ def generate(snapshot: dict) -> tuple[list[dict], dict]:
             pages.append(hp)
             homes[lang] = hp["path"]
 
+    bridge_pages, bridge_links = [], {}
+    if snapshot.get("bridge"):  # the pages need the holidays of every state and canton
+        import bridge
+        bridge_pages, bridge_links = bridge.generate(snapshot["bridge"], scopes, today)
+    for p in pages:
+        p["body"] = re.sub(r"<!--bridge:([\w-]+)-->", lambda m: bridge_link(bridge_links.get((p["lang"], m.group(1)))), p["body"])
+    pages += bridge_pages
+
     link_languages(pages)
     for p in pages:  # the English home is a hand-written page: add it to the alternates and the language switch
         if p.get("group") == "home":
@@ -752,7 +765,8 @@ def generate(snapshot: dict) -> tuple[list[dict], dict]:
     extras = {"page_map": page_map, "school_ccs": sorted(by_cc), "public_ccs": public_ccs["en"],
               "scope_count": len(scopes), "coverage": snapshot.get("coverage"),
               "localized": {l: school_index_url(l) for l in LANGS if l != "en" and any(l in s.langs for s in scopes)},
-              "homes": homes}
+              "homes": homes,
+              "bridge": [(l, u) for (l, key), (u, _) in bridge_links.items() if "-" not in key]}
     return pages, extras
 
 

@@ -168,6 +168,9 @@ def llms_txt(stats: dict, extras: dict | None) -> str:
                  "pt": "Portuguese", "cs": "Czech", "sk": "Slovak", "ro": "Romanian"}
         lines += ["", "## Other languages", ""]
         lines += [f"- [School holidays in {names.get(l, l)}](https://holibase.org{u})" for l, u in extras["localized"].items()]
+    if extras and extras.get("bridge"):
+        lines += ["", "## Bridge days: most days off from few days of leave, per state and canton", ""]
+        lines += [f"- [{u}](https://holibase.org{u}) ({l})" for l, u in extras["bridge"]]
     if extras:
         lines += ["", "## School holidays", ""]
         from generate import country_name
@@ -185,6 +188,8 @@ def build(fetch: bool = False) -> None:
         # Guard against a broken database read wiping hundreds of pages from the live site.
         if len(data["scopes"]) < 100 or len(data["public"]) < 200:
             sys.exit(f"snapshot looks incomplete ({len(data['scopes'])} school scopes, {len(data['public'])} countries); not building")
+        if len(data["bridge"]) < 42:  # 16 German states and 26 Swiss cantons
+            sys.exit(f"snapshot looks incomplete ({len(data['bridge'])} regions for the bridge day pages); not building")
         SNAPSHOT.parent.mkdir(exist_ok=True)
         SNAPSHOT.write_text(json.dumps(data, default=str, ensure_ascii=False))
         print(f"snapshot: {len(data['scopes'])} school scopes, {len(data['public'])} countries")
