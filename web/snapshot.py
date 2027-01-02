@@ -88,8 +88,9 @@ select coalesce(json_agg(x order by x->>'cc'), '[]'::json) from (
 
 # Public holidays of every state (DE) and canton (CH) for the bridge day pages (bridge.py): this year and next,
 # plus the January after, so that the turn of the year is complete. "optional" are the Swiss days that are not
-# legal holidays but treated like one (Easter Monday in Zug).
-BRIDGE_LANGS = {"DE": ["de"], "CH": ["de", "fr", "it"]}
+# legal holidays but treated like one (Easter Monday in Zug). Austria has the same holidays in every state, so it is one
+# region: the whole country, with no subdivision.
+BRIDGE_LANGS = {"DE": ["de"], "AT": ["de"], "CH": ["de", "fr", "it"]}
 BRIDGE_SQL = """
 select coalesce(json_agg(x order by x->>'sub'), '[]'::json) from (
   select json_build_object(
@@ -98,8 +99,10 @@ select coalesce(json_agg(x order by x->>'sub'), '[]'::json) from (
                     from public.get_public_holidays(s.country_code::text, %(y0)s, %(bridge_to)s, s.code, l, array['public', 'optional']) p))
                    from unnest({bridge_langs}) l)
   ) as x
-  from public.subdivisions s
-  where s.country_code = any(%(bridge_ccs)s) and s.code ~ '^[A-Z]{{2}}-[A-Z]{{2}}$'
+  from (select country_code, code, name from public.subdivisions where code ~ '^(DE|CH)-[A-Z]{{2}}$'
+        union all
+        select code, null, null from public.countries where code = 'AT') s
+  where s.country_code = any(%(bridge_ccs)s)
 ) q
 """
 

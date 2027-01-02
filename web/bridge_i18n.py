@@ -1,5 +1,5 @@
 """
-Texts for the bridge day pages (bridge.py): German for Germany, and German, French and Italian for Switzerland.
+Texts for the bridge day pages (bridge.py): German for Germany and Austria, and German, French and Italian for Switzerland.
 Swiss German is derived from German: "Ferientage" instead of "Urlaubstage", and no "ß".
 """
 
@@ -67,8 +67,8 @@ DE = {
     "th_weekday": "Feiertage Mo–Fr", "th_n": "{n} Urlaubstage",
     "unit_DE": "Bundesland", "unit_CH": "Kanton",
     "index_title": "Brückentage {year}: mehr freie Tage aus deinem Urlaub",
-    "index_answer": "Lege deine freien Tage um die Feiertage herum und mache aus wenigen Tagen lange Auszeiten. Die Termine gibt es für jedes Bundesland und jeden Kanton.",
-    "index_desc": "Brückentage {year} für alle Bundesländer in Deutschland und alle Kantone der Schweiz: die besten Termine und wie viele freie Tage sie bringen.",
+    "index_answer": "Lege deine freien Tage um die Feiertage herum und mache aus wenigen Tagen lange Auszeiten. Die Termine gibt es für Österreich, jedes deutsche Bundesland und jeden Schweizer Kanton.",
+    "index_desc": "Brückentage {year} für alle Bundesländer in Deutschland, für Österreich und alle Kantone der Schweiz: die besten Termine und wie viele freie Tage sie bringen.",
     "area": {
         "by_mh": "In Gemeinden mit überwiegend katholischer Bevölkerung", "augsburg": "Nur in der Stadt Augsburg",
         "sn": "Nur in einzelnen katholischen Gemeinden im sorbischen Siedlungsgebiet",
@@ -91,6 +91,34 @@ def _swiss(x):
 
 
 DE_CH = _swiss(DE)
+
+
+def _austrian(x):
+    """Austrians say Fenstertag or Zwickeltag."""
+    if isinstance(x, dict):
+        return {k: _austrian(v) for k, v in x.items()}
+    if isinstance(x, list):
+        return [_austrian(v) for v in x]
+    return x.replace("Brückentermin", "Fenstertag-Termin").replace("Brückent", "Fenstert").replace("Heiligabend und Silvester", "Der 24. und der 31. Dezember")
+
+
+DE_AT = _austrian(DE) | {
+    "overline": "Fenstertage, Zwickeltage, Brückentage · {country}",
+    "title": "Fenstertage {year} {label}: {n} Urlaubstage, {total} Tage frei",
+    "desc": "Aus {n} Urlaubstagen werden {year} in Österreich {total} freie Tage, aus {n2} werden {total2}. "
+            "Alle Fenstertage und Zwickeltage mit genauen Terminen, Feiertagen und Schulferien.",
+    "a_rule": "Urlaub vereinbarst du mit deinem Arbeitgeber, und an Fenstertagen wollen viele gleichzeitig frei haben. Frag deshalb früh und sprich dich im Team ab.",
+    "more_faq": [
+        ("Was ist der persönliche Feiertag?",
+         "Einen Urlaubstag pro Urlaubsjahr darfst du selbst festlegen, zum Beispiel an einem Fenstertag. Du musst ihn spätestens drei Monate vorher schriftlich ankündigen, "
+         "und dein Arbeitgeber kann ihn nicht ablehnen. Er zählt zu deinem normalen Urlaub."),
+        ("Was ist der Unterschied zwischen Fenstertag, Zwickeltag und Brückentag?",
+         "Es gibt keinen. Alle drei meinen einen Arbeitstag zwischen einem Feiertag und dem Wochenende. In Österreich sagt man Fenstertag oder Zwickeltag, in Deutschland Brückentag."),
+        ("Gelten die Fenstertage in allen Bundesländern?",
+         "Ja. Die gesetzlichen Feiertage sind in ganz Österreich gleich. Nur die Schulferien unterscheiden sich je nach Bundesland."),
+    ],
+    "others": "Schulferien in deinem Bundesland",
+}
 
 FR = {
     "app_title": "Planifiez vos vacances dans l'app gratuite Holibase",
@@ -239,35 +267,35 @@ _FR_CANTON = {
 
 # The card on the home pages. English has no bridge day pages of its own, so its links name the language they lead to.
 HOME = {
-    "en": {"overline": "Bridge days {year}", "title": "In Germany, turn {n} days of leave into up to {hi} days off.",
-           "text": "Put your leave around the public holidays. In Switzerland you can get up to {hi2}. Best dates for every "
-                   "German state and Swiss canton, in German, French and Italian.",
+    "en": {"overline": "Bridge days {year}", "title": "In Germany, turn {n} days of leave into up to {DE} days off.",
+           "text": "Put your leave around the public holidays. In Austria you can get up to {AT}, in Switzerland "
+                   "up to {CH}. The pages are in German, French and Italian.",
            "app": "Plan it in the free iPhone and iPad app"},
-    "de": {"overline": "Brückentage {year}", "title": "Aus {n} Urlaubstagen bis zu {hi} freie Tage machen.",
-           "text": "Leg deinen Urlaub um die Feiertage herum. {hi} Tage sind in Deutschland möglich, {hi2} in der Schweiz. "
-                   "Die besten Termine gibt es für jedes Bundesland und jeden Kanton.",
+    "de": {"overline": "Brückentage {year}", "title": "Aus {n} Urlaubstagen bis zu {DE} freie Tage machen.",
+           "text": "Leg deinen Urlaub um die Feiertage herum. {DE} Tage sind in Deutschland möglich, {AT} in Österreich "
+                   "und {CH} in der Schweiz. Hier findest du die besten Termine.",
            "app": "In der kostenlosen App für iPhone und iPad planen"},
-    "fr": {"overline": "Ponts {year}", "title": "En Suisse, {n} jours de vacances donnent jusqu'à {hi} jours libres.",
+    "fr": {"overline": "Ponts {year}", "title": "En Suisse, {n} jours de vacances donnent jusqu'à {CH} jours libres.",
            "text": "Posez vos vacances autour des jours fériés. Les meilleures dates pour chaque canton suisse.",
            "app": "Planifier dans l'app gratuite pour iPhone et iPad"},
-    "it": {"overline": "Ponti {year}", "title": "In Svizzera {n} giorni di vacanza diventano fino a {hi} giorni liberi.",
+    "it": {"overline": "Ponti {year}", "title": "In Svizzera {n} giorni di vacanza diventano fino a {CH} giorni liberi.",
            "text": "Metti le vacanze intorno ai giorni festivi. Le date migliori per ogni cantone svizzero.",
            "app": "Pianifica nell'app gratuita per iPhone e iPad"},
 }
 
 
 def texts(lang: str, cc: str) -> dict:
-    return {"fr": FR, "it": IT}.get(lang) or (DE_CH if cc == "CH" else DE)
+    return {"fr": FR, "it": IT}.get(lang) or {"CH": DE_CH, "AT": DE_AT}.get(cc, DE)
 
 
 def label(lang: str, sub: str, name: str) -> str:
     """Bayern, Kanton Zürich, canton de Genève, Canton Ticino."""
-    if sub.startswith("DE-"):
+    if sub.startswith("DE-") or sub == "AT":
         return name
     return {"de": f"Kanton {name}", "fr": f"canton {_FR_CANTON.get(sub, name)}", "it": f"Canton {name}"}[lang]
 
 
 def in_region(lang: str, sub: str, name: str) -> str:
-    if sub.startswith("DE-"):
+    if sub.startswith("DE-") or sub == "AT":
         return "im Saarland" if sub == "DE-SL" else f"in {name}"
     return {"de": "im ", "fr": "dans le ", "it": "nel "}[lang] + label(lang, sub, name)

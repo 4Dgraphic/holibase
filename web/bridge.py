@@ -1,8 +1,9 @@
 """
-Bridge day pages (Brückentage, ponts, ponti): how many days off a few days of leave bring, per German state and Swiss canton.
+Bridge day pages (Brückentage, ponts, ponti): how many days off a few days of leave bring, per German state and Swiss canton,
+and on one page for Austria, where the holidays are the same in every state.
 
     /de/brueckentage/   /de/brueckentage/deutschland/   /de/brueckentage/deutschland/bayern/
-    /de/brueckentage/schweiz/kanton…   /fr/ponts/suisse/geneve/   /it/ponti/svizzera/ticino/
+    /de/brueckentage/oesterreich/   /de/brueckentage/schweiz/kanton…   /fr/ponts/suisse/geneve/   /it/ponti/svizzera/ticino/
 
 A "window" is an unbroken run of days off: weekends, public holidays and the working days taken as leave.
 Only windows of four days or more with a public holiday on a weekday count, because any Friday off gives three days.
@@ -32,6 +33,7 @@ LEAD = 7                # leave that starts within a week can hardly be planned 
 MIN_LEN = 4
 APP_ID = "6825718202"   # Holibase in the App Store; the link opens the store of the visitor's country
 MAX_COST = 10           # longer runs are ordinary holidays with a bridge day somewhere in them
+CCS = ["DE", "AT", "CH"]  # order of the countries
 WEEK = (5, 9)           # an ordinary week: 5 days of leave, 9 days off
 
 # Holidays that apply only in parts of a region: region -> [(source, German name, area text)].
@@ -134,8 +136,10 @@ def base(n: int) -> int:
 # ---------------------------------------------------------------- one region
 
 class Region:
-    def __init__(self, raw: dict, all_raw: dict[str, dict], scope, today: dt.date):
-        self.cc, self.sub, self.raw, self.scope = raw["cc"], raw["sub"], raw, scope
+    def __init__(self, raw: dict, all_raw: dict[str, dict], scopes: list, today: dt.date):
+        self.cc, self.raw = raw["cc"], raw
+        self.sub = raw["sub"] or self.cc  # Austria is one region
+        self.scopes = scopes              # the school calendars: one, or one per state for Austria
         self.langs = [l for l in raw["holidays"] if l in SEG]
         own_local = {n for src, n, _ in LOCAL.get(self.sub, []) if src == "own"}
         rows = [h for h in raw["holidays"]["de"] if h["name"] not in own_local]
@@ -170,7 +174,7 @@ class Region:
         self.plans = {n: plan(self.windows[self.year], n) for n in BUDGETS}
 
     def name(self, lang):
-        return REGION[lang].get(self.sub) or self.raw["sub_name"]
+        return REGION[lang].get(self.sub) or self.raw["sub_name"] or country_name(self.cc, lang)
 
     def total(self, n):
         ws, weeks = self.plans[n]
@@ -184,14 +188,23 @@ class Region:
         return sorted(x for x in self.dates if x.year == y and x.weekday() < 5)
 
     def url(self, lang):
-        return hub_url(lang, self.cc) + slugify(self.name(lang), lang) + "/"
+        return hub_url(lang, self.cc) + (slugify(self.name(lang), lang) + "/" if self.raw["sub"] else "")
 
-    def school(self, w: Window) -> str | None:
-        """Is the leave in the school holidays? None when the school calendar for these days is missing or incomplete."""
-        if not self.scope:
+    def school(self, w: Window, lang: str, t: dict) -> str | None:
+        """Is the leave in the school holidays? None when the school calendar for these days is missing or incomplete.
+        With several states: the names of the states where it is, if not all agree."""
+        found = {s.name(lang): self._school(s, w) for s in self.scopes}
+        if not found or None in found.values():
             return None
+        if len(set(found.values())) == 1:
+            return t[next(iter(found.values()))]
+        yes = sorted(n for n, x in found.items() if x == "school_yes")
+        return ", ".join(yes) if 0 < len(yes) <= 4 else t["school_part"]
+
+    @staticmethod
+    def _school(scope, w: Window) -> str | None:
         by_sy = defaultdict(list)
-        for p in self.scope.periods("en"):
+        for p in scope.periods("en"):
             if p["kind"] == "break":
                 by_sy[p["school_year"]].append((d(p["start_date"]), d(p["end_date"])))
         full = {sy: ps for sy, ps in by_sy.items() if len(ps) >= 4}
@@ -235,7 +248,7 @@ def crumbs(L: Loc, cc: str, *more) -> tuple[str, dict]:
     t = texts(L.lang, cc)
     items = [(L.t("home"), home_url(L.lang))]
     if L.lang == "de":  # only German has pages for more than one country
-        items += [(t["crumb"], index_url("de")), (L.country(cc), hub_url("de", cc))]
+        items += [(texts("de", "DE")["crumb"], index_url("de")), (L.country(cc), hub_url("de", cc))]
     else:
         items.append((f"{t['crumb']} {L.in_country(cc)}", hub_url(L.lang, cc)))
     return breadcrumb(items + list(more))
@@ -328,12 +341,12 @@ def region_page(r: Region, siblings: list[Region], today: dt.date, lang: str, sc
         best = highlights(r.windows[y])
         parts = []
         if best:
-            school = [r.school(w) for w in best]
+            school = [r.school(w, lang, t) for w in best]
             with_school = any(school)
             rows = "".join(
                 f'<tr><td class="num"><b>{esc(L.span(w.a, w.b))}</b><br><span class="muted">{esc(holiday_list(w))}</span></td>'
                 f'<td>{esc(leave_days(L, w.leave))}</td><td class="num">{w.cost}</td><td class="num"><b>{w.len}</b></td>'
-                + (f'<td>{esc(t[s]) if s else "–"}</td>' if with_school else "") + "</tr>" for w, s in zip(best, school))
+                + (f'<td>{esc(s or "–")}</td>' if with_school else "") + "</tr>" for w, s in zip(best, school))
             heads = ["th_free", "th_take", "th_cost", "th_len"] + (["th_school"] if with_school else [])
             parts.append(f"""<p>{esc(t['best_note'])}</p><div class="table-scroll"><table class="data">
 <thead><tr>{''.join(f'<th scope="col">{esc(t[h])}</th>' for h in heads)}</tr></thead><tbody>{rows}</tbody></table></div>""")
@@ -371,12 +384,16 @@ def region_page(r: Region, siblings: list[Region], today: dt.date, lang: str, sc
     faq.append((t["q_count"].format(year=year, in_region=inr),
                 t["a_count_custom" if r.custom & set(wd) else "a_count"].format(n=len(wd), year=year)))
     faq.append((t["q_rule"], t["a_rule"]))
+    faq += t.get("more_faq", [])
     faq_section, faq_ld = faq_html(L, faq)
 
     custom = sorted(x for x in r.custom if x.year in r.years and x.weekday() < 5)
     custom_note = f"<p>{esc(t['custom'].format(list=', '.join(dict.fromkeys(names[x] for x in custom))))}</p>" if custom else ""
-    chips = "".join(f'<a class="chip" href="{s.url(lang)}">{esc(s.name(lang))}</a>' for s in sorted(siblings, key=lambda s: s.name(lang)) if s is not r)
-    crumb_html, crumb_ld = crumbs(L, r.cc, (name, r.url(lang)))
+    # One page per country: link to the school holidays of the states instead of other bridge day pages.
+    whole = not r.raw["sub"]
+    chips = "".join(f'<a class="chip" href="{s.url(lang)}">{esc(s.name(lang))}</a>'
+                    for s in sorted(r.scopes if whole else siblings, key=lambda s: s.name(lang)) if s is not r)
+    crumb_html, crumb_ld = crumbs(L, r.cc, *([] if whole else [(name, r.url(lang))]))
     feed = t["feed"].format(label=lab)
     school_link = f'<a href="{school_url}">{esc(t["link_school"].format(label=lab))}</a> · ' if school_url else ""
     body = f"""<section style="padding-bottom: 0"><div class="wrap gen">
@@ -394,13 +411,15 @@ def region_page(r: Region, siblings: list[Region], today: dt.date, lang: str, sc
 {''.join(sections)}
 <div class="card subscribe-card"><h2 class="h3">{esc(L.t('add_title'))}</h2>
 <p class="body-s muted" style="margin: 4px 0 16px">{esc(L.t('add_desc'))}</p>
-<div class="subscribe">{subscribe_html(L, feed, f"/v1/public-holidays/{r.cc}.ics?subdivision={r.sub}&lang={lang}", feed)}</div>
+<div class="subscribe">{subscribe_html(L, feed, f"/v1/public-holidays/{r.cc}.ics?{'' if whole else f'subdivision={r.sub}&'}lang={lang}", feed)}</div>
 <p class="body-s" style="margin: 16px 0 0">{school_link}<a href="{public_country_url(lang, r.cc)}">{esc(t['link_public'].format(in_country=L.in_country(r.cc)))}</a></p></div>
 {faq_section}
 <section class="gen-section"><h2>{esc(t['how'])}</h2><p>{esc(t['how_text'])}</p>{custom_note}
 <p class="body-s subtle">{esc(L.t('attribution'))} {t['src_ch'] if r.cc == 'CH' else ''}</p></section>
-<section class="gen-section"><h2>{esc(t['others'])}</h2><div class="chips">{chips}</div></section>
+{f'<section class="gen-section"><h2>{esc(t["others"])}</h2><div class="chips">{chips}</div></section>' if chips else ''}
 </div></section>"""
+    if r.cc == "AT":
+        body = body.replace("Januar", "Jänner")
     p = page(lang, r.url(lang), t["title"].format(**kw), t["desc"].format(**kw), body, nav="calendar", ld=[crumb_ld, faq_ld],
              lastmod=today.isoformat(), group=f"bridge:{r.sub}", meta_title=t["title"].format(**kw))
     p["script"] = "bridge.js"
@@ -445,7 +464,8 @@ def index_page(by_cc: dict[str, list[Region]], today: dt.date) -> dict:
     year = next(iter(by_cc.values()))[0].year
     crumb_html, crumb_ld = breadcrumb([(L.t("home"), home_url("de")), (t["crumb"], index_url("de"))])
     parts = "".join(f'<section class="gen-section"><h2><a href="{hub_url("de", cc)}">{esc(L.country(cc))}</a></h2><div class="chips">'
-                    + "".join(f'<a class="chip" href="{r.url("de")}">{esc(r.name("de"))}</a>' for r in sorted(rs, key=lambda r: r.name("de")))
+                    + "".join(f'<a class="chip" href="{r.url("de")}">{esc(r.name("de") if r.raw["sub"] else texts("de", cc)["h1"].format(year=year, in_region=L.in_country(cc)))}</a>'
+                              for r in sorted(rs, key=lambda r: r.name("de")))
                     + "</div></section>" for cc, rs in by_cc.items())
     title = t["index_title"].format(year=year)
     body = f"""<section style="padding-bottom: 0"><div class="wrap gen">
@@ -462,8 +482,10 @@ def index_page(by_cc: dict[str, list[Region]], today: dt.date) -> dict:
 def home_card(lang: str, by_cc: dict[str, list[Region]]) -> str:
     """The card on a home page. The English one links to every country and language there is."""
     shown = {cc: rs for cc, rs in by_cc.items() if lang == "en" or lang in rs[0].langs}
-    t, best = HOME[lang], [max(r.total(MAIN) for r in rs) for rs in shown.values()]  # Germany first
-    kw = dict(year=next(iter(shown.values()))[0].year, n=MAIN, hi=best[0], hi2=best[-1])
+    t, best = HOME[lang], {cc: max(r.total(MAIN) for r in rs) for cc, rs in shown.items()}
+    if lang in ("en", "de") and len(best) < len(CCS):  # the text names all three countries
+        return ""
+    kw = dict(year=next(iter(shown.values()))[0].year, n=MAIN, **best)
     links = [(hub_url(l, cc), l, f"{country_name(cc, l)} ({LANG_NAMES[l]})" if lang == "en" else country_name(cc, l))
              for cc, rs in shown.items() for l in (rs[0].langs if lang == "en" else [lang])]
     buttons = "".join(f'<a class="btn btn-dark" href="{u}" hreflang="{l}" lang="{l}">{esc(name)}</a>' for u, l, name in links)
@@ -488,22 +510,26 @@ def generate(raws: list[dict], scopes: list, today: dt.date) -> tuple[list[dict]
     """Returns (pages, links, home cards): links maps (language, region or country code) to (url, link text) for the
     other pages, home cards maps the language of a home page to its card."""
     all_raw = {r["sub"]: r for r in raws}
-    by_sub = {s.sub: s for s in scopes if s.sub and not s.auth}
+    own = [s for s in scopes if s.sub and not s.auth]
     by_cc = defaultdict(list)
-    for raw in sorted(raws, key=lambda r: (r["cc"] != "DE", r["sub"])):
-        by_cc[raw["cc"]].append(Region(raw, all_raw, by_sub.get(raw["sub"]), today))
+    for raw in sorted(raws, key=lambda r: (CCS.index(r["cc"]), r["sub"] or "")):
+        by_cc[raw["cc"]].append(Region(raw, all_raw, [s for s in own if (s.sub == raw["sub"] if raw["sub"] else s.cc == raw["cc"])], today))
     if not by_cc:
         return [], {}, {}
     pages, links = [index_page(by_cc, today)], {}
     for cc, regions in by_cc.items():
         for lang in regions[0].langs:
             t = texts(lang, cc)
-            pages.append(hub_page(cc, regions, today, lang))
+            if regions[0].raw["sub"]:
+                pages.append(hub_page(cc, regions, today, lang))
             links[(lang, cc)] = (hub_url(lang, cc), t["link_here"].format(label=Loc(lang).in_country(cc)))
             for r in regions:
-                scope = r.scope
+                scope = r.scopes[0] if r.scopes and r.raw["sub"] else None
                 pages.append(region_page(r, regions, today, lang, scope.url(lang) if scope and lang in scope.langs else None))
-                links[(lang, r.sub)] = (r.url(lang), t["link_here"].format(label=label(lang, r.sub, r.name(lang))))
+                if r.raw["sub"]:
+                    links[(lang, r.sub)] = (r.url(lang), t["link_here"].format(label=label(lang, r.sub, r.name(lang))))
+                else:  # the school holiday pages of the states link to the page of the country
+                    links.update({(lang, s.sub): links[(lang, cc)] for s in r.scopes})
     langs = {l for rs in by_cc.values() for l in rs[0].langs}
     cards = {l: home_card(l, by_cc) for l in HOME if l == "en" or l in langs}
     return [with_banner(p) for p in pages], links, cards
