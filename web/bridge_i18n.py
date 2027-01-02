@@ -237,6 +237,25 @@ _FR_CANTON = {
 }
 
 
+# The card on the home pages. English has no bridge day pages of its own, so its links name the language they lead to.
+HOME = {
+    "en": {"overline": "Bridge days {year}", "title": "In Germany, turn {n} days of leave into up to {hi} days off.",
+           "text": "Put your leave around the public holidays. In Switzerland you can get up to {hi2}. Best dates for every "
+                   "German state and Swiss canton, in German, French and Italian.",
+           "app": "Plan it in the free iPhone and iPad app"},
+    "de": {"overline": "Brückentage {year}", "title": "Aus {n} Urlaubstagen bis zu {hi} freie Tage machen.",
+           "text": "Leg deinen Urlaub um die Feiertage herum. {hi} Tage sind in Deutschland möglich, {hi2} in der Schweiz. "
+                   "Die besten Termine gibt es für jedes Bundesland und jeden Kanton.",
+           "app": "In der kostenlosen App für iPhone und iPad planen"},
+    "fr": {"overline": "Ponts {year}", "title": "En Suisse, {n} jours de vacances donnent jusqu'à {hi} jours libres.",
+           "text": "Posez vos vacances autour des jours fériés. Les meilleures dates pour chaque canton suisse.",
+           "app": "Planifier dans l'app gratuite pour iPhone et iPad"},
+    "it": {"overline": "Ponti {year}", "title": "In Svizzera {n} giorni di vacanza diventano fino a {hi} giorni liberi.",
+           "text": "Metti le vacanze intorno ai giorni festivi. Le date migliori per ogni cantone svizzero.",
+           "app": "Pianifica nell'app gratuita per iPhone e iPad"},
+}
+
+
 def texts(lang: str, cc: str) -> dict:
     return {"fr": FR, "it": IT}.get(lang) or (DE_CH if cc == "CH" else DE)
 

@@ -643,6 +643,7 @@ def home_page(lang: str, by_cc: dict[str, list[Scope]], public_ccs: list[str], t
     </div>
   </div>
 </section>
+<!--bridge-home-->
 <section id="countries" style="padding-top: 0">
   <div class="wrap">
     <h2 class="h1" style="margin-bottom: 24px">{esc(L.t('home_countries'))}</h2>
@@ -743,12 +744,13 @@ def generate(snapshot: dict) -> tuple[list[dict], dict]:
             pages.append(hp)
             homes[lang] = hp["path"]
 
-    bridge_pages, bridge_links = [], {}
+    bridge_pages, bridge_links, bridge_cards = [], {}, {}
     if snapshot.get("bridge"):  # the pages need the holidays of every state and canton
         import bridge
-        bridge_pages, bridge_links = bridge.generate(snapshot["bridge"], scopes, today)
+        bridge_pages, bridge_links, bridge_cards = bridge.generate(snapshot["bridge"], scopes, today)
     for p in pages:
         p["body"] = re.sub(r"<!--bridge:([\w-]+)-->", lambda m: bridge_link(bridge_links.get((p["lang"], m.group(1)))), p["body"])
+        p["body"] = p["body"].replace("<!--bridge-home-->", bridge_cards.get(p["lang"], ""))
     pages += bridge_pages
 
     link_languages(pages)
@@ -766,6 +768,7 @@ def generate(snapshot: dict) -> tuple[list[dict], dict]:
               "scope_count": len(scopes), "coverage": snapshot.get("coverage"),
               "localized": {l: school_index_url(l) for l in LANGS if l != "en" and any(l in s.langs for s in scopes)},
               "homes": homes,
+              "bridge_home": bridge_cards.get("en", ""),
               "bridge": [(l, u) for (l, key), (u, _) in bridge_links.items() if "-" not in key]}
     return pages, extras
 

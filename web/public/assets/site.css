@@ -401,12 +401,13 @@ textarea.input.plain { height: auto; padding: var(--space-3) var(--space-4); res
 .home-country h3 a:hover { text-decoration: underline; }
 
 /* ---------- language suggestion */
-.lang-hint { position: fixed; left: 50%; transform: translateX(-50%); top: 96px; z-index: 30; max-width: calc(100% - 32px);
+.lang-hint { position: fixed; left: 50%; transform: translateX(-50%); top: 96px; z-index: 30; width: max-content; max-width: calc(100% - 32px);
   display: flex; align-items: center; gap: var(--space-3); padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
   background: var(--surface-inverse); color: var(--ink-inverse); border-radius: var(--radius-pill); box-shadow: var(--shadow-float);
   font: 500 14px/20px var(--font-text); }
 .lang-hint a { color: var(--ink-inverse); font-weight: 600; white-space: nowrap; }
 .lang-hint button { background: none; border: 0; color: var(--ink-inverse); font-size: 20px; line-height: 1; cursor: pointer; padding: 4px 10px; }
+@media (max-width: 480px) { .lang-hint { border-radius: var(--radius-lg); } }
 
 /* ---------- bridge day pages */
 .month .day.leave { background: var(--coral); color: var(--on-coral); }
@@ -430,3 +431,13 @@ textarea.input.plain { height: auto; padding: var(--space-3) var(--space-4); res
 .app-card ul { margin: 0; padding-left: 20px; }
 .app-get { display: grid; gap: var(--space-2); justify-items: center; }
 @media (max-width: 760px) { .app-get { width: 100%; justify-items: stretch; text-align: center; } }
+.bridge-days { padding: var(--space-12) 0; }
+.bridge-home { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-8); }
+.bridge-home > div:first-child { flex: 1 1 480px; max-width: 680px; }
+.bridge-home .overline, .bridge-home .h1, .bridge-home a.body-s { color: var(--on-coral); }
+.bridge-home .body-l { margin: var(--space-4) 0 0; }
+.bridge-home-links { flex: 0 1 420px; display: grid; gap: var(--space-4); }
+.bridge-home-links .actions { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.bridge-home-links .btn { padding: 0 var(--space-3); }
+@media (max-width: 760px) { .bridge-home-links { flex-basis: 100%; } }
+@media (max-width: 480px) { .bridge-home-links .actions { grid-template-columns: minmax(0, 1fr); } }

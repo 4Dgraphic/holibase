@@ -227,6 +227,7 @@ def build(fetch: bool = False) -> None:
             chips = "".join(f'<a class="chip" href="/public-holidays/{cc.lower()}/">{generate.esc(generate.country_name(cc))}</a>'
                             for cc in sorted(extras["public_ccs"], key=generate.country_name))
             body = body.replace("<!--country-chips-->", chips)
+        body = body.replace("<!--bridge-home-->", extras["bridge_home"] if extras else "")
         ld = home_ld(stats) if meta["path"] == "/" else None
         if meta["path"] == "/" and extras and len(extras.get("homes", {})) > 1:
             meta["alternates"] = extras["homes"]
