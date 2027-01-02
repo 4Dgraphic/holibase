@@ -6,6 +6,10 @@ Swiss German is derived from German: "Ferientage" instead of "Urlaubstage", and 
 PATHS = {"de": "brueckentage", "fr": "ponts", "it": "ponti"}
 
 DE = {
+    "app_title": "Plane deinen Urlaub in der kostenlosen Holibase-App",
+    "app_text": "Trag deine eigenen Arbeitstage ein und finde die längsten Pausen für deine Region.",
+    "app_points": ["An den Schulferien ausrichten", "Urlaubsplan als PDF herunterladen", "Komplett kostenlos, ohne Werbung und ohne Konto"],
+    "app_cta": "Im App Store laden", "app_req": "Für iPhone und iPad ab iOS 26",
     "crumb": "Brückentage",
     "overline": "Brückentage · {country}",
     "title": "Brückentage {year} {label}: {n} Urlaubstage, {total} Tage frei",
@@ -78,8 +82,10 @@ DE = {
 def _swiss(x):
     if isinstance(x, dict):
         return {k: _swiss(v) for k, v in x.items()}
+    if isinstance(x, list):
+        return [_swiss(v) for v in x]
     for a, b in (("Urlaubstag", "Ferientag"), ("Urlaubswoche", "Ferienwoche"), ("aus deinem Urlaub", "aus deinen Ferien"), ("Urlaub muss genehmigt", "Ferien müssen genehmigt"),
-                 ("Urlaub nehmen", "Ferien nehmen"), ("ß", "ss")):
+                 ("Urlaub nehmen", "Ferien nehmen"), ("deinen Urlaub in", "deine Ferien in"), ("Urlaubsplan", "Ferienplan"), ("ß", "ss")):
         x = x.replace(a, b)
     return x
 
@@ -87,6 +93,10 @@ def _swiss(x):
 DE_CH = _swiss(DE)
 
 FR = {
+    "app_title": "Planifiez vos vacances dans l'app gratuite Holibase",
+    "app_text": "Indiquez vos propres jours de travail et trouvez les plus longues pauses pour votre région.",
+    "app_points": ["Caler les pauses sur les vacances scolaires", "Télécharger le plan en PDF", "Entièrement gratuite, sans publicité et sans compte"],
+    "app_cta": "Télécharger dans l'App Store", "app_req": "Pour iPhone et iPad, dès iOS 26",
     "crumb": "Ponts",
     "overline": "Ponts · {country}",
     "title": "Ponts {year} {label} : {n} jours de vacances, {total} jours libres",
@@ -150,6 +160,10 @@ FR = {
 }
 
 IT = {
+    "app_title": "Pianifica le vacanze nell'app gratuita Holibase",
+    "app_text": "Inserisci i tuoi giorni di lavoro e trova le pause più lunghe per la tua regione.",
+    "app_points": ["Allinea le pause alle vacanze scolastiche", "Scarica il piano in PDF", "Completamente gratuita, senza pubblicità e senza account"],
+    "app_cta": "Scarica dall'App Store", "app_req": "Per iPhone e iPad con iOS 26 o successivo",
     "crumb": "Ponti",
     "overline": "Ponti · {country}",
     "title": "Ponti {year} {label}: {n} giorni di vacanza, {total} giorni liberi",

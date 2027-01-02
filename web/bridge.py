@@ -30,6 +30,7 @@ BUDGETS = [5, 10, 15, 20, 25, 30]
 MAIN, BIG = 10, 25      # the number of leave days in titles, and the second one in the comparison
 LEAD = 7                # leave that starts within a week can hardly be planned any more
 MIN_LEN = 4
+APP_ID = "6825718202"   # Holibase in the App Store; the link opens the store of the visitor's country
 MAX_COST = 10           # longer runs are ordinary holidays with a bridge day somewhere in them
 WEEK = (5, 9)           # an ordinary week: 5 days of leave, 9 days off
 
@@ -240,6 +241,20 @@ def crumbs(L: Loc, cc: str, *more) -> tuple[str, dict]:
     return breadcrumb(items + list(more))
 
 
+def app_card(t: dict) -> str:
+    points = "".join(f"<li>{esc(x)}</li>" for x in t["app_points"])
+    return f"""<aside class="card tile-mint app-card"><div><h2 class="h3">{esc(t['app_title'])}</h2>
+<p>{esc(t['app_text'])}</p><ul>{points}</ul></div>
+<div class="app-get"><a class="btn btn-dark" href="https://apps.apple.com/app/id{APP_ID}" rel="noopener">{esc(t['app_cta'])}</a>
+<span class="body-s">{esc(t['app_req'])}</span></div></aside>"""
+
+
+def with_banner(p: dict) -> dict:
+    """Safari on iPhone and iPad shows its own banner for the app."""
+    p["head"] = f'<meta name="apple-itunes-app" content="app-id={APP_ID}">'
+    return p
+
+
 def leave_days(L: Loc, leave: list[dt.date]) -> str:
     """Mon 30 Mar – Thu 2 Apr, Tue 6 Apr"""
     runs = []
@@ -374,6 +389,7 @@ def region_page(r: Region, siblings: list[Region], today: dt.date, lang: str, sc
 <div class="card plan-card"><h2 class="h3">{esc(t['picker'])}</h2>
 <div class="budgets">{''.join(buttons)}</div>
 {''.join(panels)}</div>
+{app_card(t)}
 {year_section}
 {''.join(sections)}
 <div class="card subscribe-card"><h2 class="h3">{esc(L.t('add_title'))}</h2>
@@ -415,6 +431,7 @@ def hub_page(cc: str, regions: list[Region], today: dt.date, lang: str) -> dict:
 <p class="body-s muted">{esc(L.t('updated', date=L.day(today)))}</p>
 <!--langs-->
 <section class="gen-section">{hub_table(L, regions)}</section>
+{app_card(t)}
 <section class="gen-section"><h2>{esc(t['how'])}</h2><p>{esc(t['how_text'])}</p>
 <p class="body-s"><a href="{public_country_url(lang, cc)}">{esc(t['link_public'].format(in_country=inc))}</a></p></section>
 </div></section>"""
@@ -436,6 +453,7 @@ def index_page(by_cc: dict[str, list[Region]], today: dt.date) -> dict:
 <h1 class="h1">{esc(title)}</h1>
 <p class="body-l answer">{esc(t['index_answer'])}</p>
 {parts}
+{app_card(t)}
 </div></section>"""
     return page("de", index_url("de"), title, t["index_desc"].format(year=year), body, nav="calendar", ld=[crumb_ld],
                 lastmod=today.isoformat(), meta_title=title)
@@ -460,4 +478,4 @@ def generate(raws: list[dict], scopes: list, today: dt.date) -> tuple[list[dict]
                 scope = r.scope
                 pages.append(region_page(r, regions, today, lang, scope.url(lang) if scope and lang in scope.langs else None))
                 links[(lang, r.sub)] = (r.url(lang), t["link_here"].format(label=label(lang, r.sub, r.name(lang))))
-    return pages, links
+    return [with_banner(p) for p in pages], links
