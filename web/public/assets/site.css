@@ -401,12 +401,13 @@ textarea.input.plain { height: auto; padding: var(--space-3) var(--space-4); res
 .home-country h3 a:hover { text-decoration: underline; }
 
 /* ---------- language suggestion */
-.lang-hint { position: fixed; left: 50%; transform: translateX(-50%); top: 96px; z-index: 30; max-width: calc(100% - 32px);
+.lang-hint { position: fixed; left: 50%; transform: translateX(-50%); top: 96px; z-index: 30; width: max-content; max-width: calc(100% - 32px);
   display: flex; align-items: center; gap: var(--space-3); padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
   background: var(--surface-inverse); color: var(--ink-inverse); border-radius: var(--radius-pill); box-shadow: var(--shadow-float);
   font: 500 14px/20px var(--font-text); }
 .lang-hint a { color: var(--ink-inverse); font-weight: 600; white-space: nowrap; }
 .lang-hint button { background: none; border: 0; color: var(--ink-inverse); font-size: 20px; line-height: 1; cursor: pointer; padding: 4px 10px; }
+@media (max-width: 480px) { .lang-hint { border-radius: var(--radius-lg); } }
 
 /* ---------- bridge day pages */
 .month .day.leave { background: var(--coral); color: var(--on-coral); }
