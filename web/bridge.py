@@ -20,8 +20,8 @@ from collections import defaultdict
 
 from babel.dates import format_date, get_day_names, get_month_names
 
-from bridge_i18n import PATHS as SEG, in_region, label, texts
-from generate import (Loc, REGION, breadcrumb, country_name, d, esc, faq_html, home_url, page, public_country_url, slugify,
+from bridge_i18n import HOME, PATHS as SEG, in_region, label, texts
+from generate import (LANG_NAMES, Loc, REGION, breadcrumb, country_name, d, esc, faq_html, home_url, page, public_country_url, slugify,
                       subscribe_html)
 from i18n import PATHS
 
@@ -459,15 +459,41 @@ def index_page(by_cc: dict[str, list[Region]], today: dt.date) -> dict:
                 lastmod=today.isoformat(), meta_title=title)
 
 
-def generate(raws: list[dict], scopes: list, today: dt.date) -> tuple[list[dict], dict]:
-    """Returns (pages, links): links maps (language, region or country code) to (url, link text) for the other pages."""
+def home_card(lang: str, by_cc: dict[str, list[Region]]) -> str:
+    """The card on a home page. The English one links to every country and language there is."""
+    shown = {cc: rs for cc, rs in by_cc.items() if lang == "en" or lang in rs[0].langs}
+    t, best = HOME[lang], [max(r.total(MAIN) for r in rs) for rs in shown.values()]  # Germany first
+    kw = dict(year=next(iter(shown.values()))[0].year, n=MAIN, hi=best[0], hi2=best[-1])
+    links = [(hub_url(l, cc), l, f"{country_name(cc, l)} ({LANG_NAMES[l]})" if lang == "en" else country_name(cc, l))
+             for cc, rs in shown.items() for l in (rs[0].langs if lang == "en" else [lang])]
+    buttons = "".join(f'<a class="btn btn-dark" href="{u}" hreflang="{l}" lang="{l}">{esc(name)}</a>' for u, l, name in links)
+    return f"""<section class="bridge-days" id="bridge-days">
+  <div class="wrap">
+    <div class="card card-lg tile-coral bridge-home">
+      <div>
+        <p class="overline">{esc(t['overline'].format(**kw))}</p>
+        <h2 class="h1">{esc(t['title'].format(**kw))}</h2>
+        <p class="body-l">{esc(t['text'].format(**kw))}</p>
+      </div>
+      <div class="bridge-home-links">
+        <div class="actions">{buttons}</div>
+        <a class="body-s" href="https://apps.apple.com/app/id{APP_ID}" rel="noopener">{esc(t['app'])} <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>"""
+
+
+def generate(raws: list[dict], scopes: list, today: dt.date) -> tuple[list[dict], dict, dict]:
+    """Returns (pages, links, home cards): links maps (language, region or country code) to (url, link text) for the
+    other pages, home cards maps the language of a home page to its card."""
     all_raw = {r["sub"]: r for r in raws}
     by_sub = {s.sub: s for s in scopes if s.sub and not s.auth}
     by_cc = defaultdict(list)
     for raw in sorted(raws, key=lambda r: (r["cc"] != "DE", r["sub"])):
         by_cc[raw["cc"]].append(Region(raw, all_raw, by_sub.get(raw["sub"]), today))
     if not by_cc:
-        return [], {}
+        return [], {}, {}
     pages, links = [index_page(by_cc, today)], {}
     for cc, regions in by_cc.items():
         for lang in regions[0].langs:
@@ -478,4 +504,6 @@ def generate(raws: list[dict], scopes: list, today: dt.date) -> tuple[list[dict]
                 scope = r.scope
                 pages.append(region_page(r, regions, today, lang, scope.url(lang) if scope and lang in scope.langs else None))
                 links[(lang, r.sub)] = (r.url(lang), t["link_here"].format(label=label(lang, r.sub, r.name(lang))))
-    return [with_banner(p) for p in pages], links
+    langs = {l for rs in by_cc.values() for l in rs[0].langs}
+    cards = {l: home_card(l, by_cc) for l in HOME if l == "en" or l in langs}
+    return [with_banner(p) for p in pages], links, cards
